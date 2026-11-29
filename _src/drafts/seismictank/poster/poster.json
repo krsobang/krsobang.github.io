@@ -1,0 +1,72 @@
+{
+ "w": 1200,
+ "title": "소화수조 내진,",
+ "highlight": "언제 무엇을",
+ "subtitle": "내진설계 기준 업무처리 가이드라인(2023. 6. 28.) · 현행 제4조·별표 2",
+ "badge": "소방청 소방분석제도과-6813(2023. 6. 28.) · 대조: 내진설계 기준 제2026-1호 · 소방시설법 시행규칙 제3조",
+ "rows": [
+  {
+   "h": 330,
+   "panels": [
+    {
+     "n": 1,
+     "title": "확인 범위",
+     "span": 6,
+     "scene": "p1.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "제4조제1호 · 별표 2",
+       "value": "본체·패드·연결부"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "고정",
+     "span": 6,
+     "scene": "p2.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "제4조제2호",
+       "value": "구조부재·패드에 고정"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": 330,
+   "panels": [
+    {
+     "n": 3,
+     "title": "배관 연결",
+     "span": 6,
+     "scene": "p3.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "제4조제3호",
+       "value": "가요성이음장치"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "제출·확인 시점",
+     "span": 6,
+     "scene": "p4.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "가이드라인 ❷ (시행규칙 제3조②2)",
+       "value": "착공신고 전 상세도"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "AI(Claude) 작성 비축척 3D 개념도 · 문구는 소방청 공문·가이드라인 PDF와 국가법령정보센터 원문(2026. 11. 30. 확인)에 있는 것만 · 생략: 수조 내부, 밸브류, 앵커 규격·개수(구조검토 대상)"
+}
