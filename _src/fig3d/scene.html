@@ -172,6 +172,24 @@ const DEV={
   const hs=M('#1b1d20',{roughness:.6});cyl([x-R*.3,y+H+R*1.4,z],[x-R*1.25,y+H*.95,z+R*.2],R*.13,hs);cyl([x-R*1.25,y+H*.95,z+R*.2],[x-R*1.25,y+H*.35,z+R*.35],R*.13,hs);
   cyl([x-R*1.25,y+H*.35,z+R*.35],[x-R*1.25,y+H*.2,z+R*.35],R*.2,MAT.dark);outlineFrom(n0)},
  door(p,o){const [x,y,z]=p,w=o.w||.9,h=o.h||2.1;box([x-w/2,y,z],[x+w/2,y+h,z+.05],MAT.door)},
+ alarm_valve(p,o){/* 유수검지장치(습식 알람밸브 형상, 개념): p=밸브 몸체 중심, 수직 배관 위. 배율 s는 공통 처리 */const [x,y,z]=p,k=1;const n0=sc.children.length;
+  const rd=M(o.color||'#c8302a',{roughness:.35,metalness:.25}),fl=M('#5b636b',{metalness:.6,roughness:.35});
+  const R=.1*k;cyl([x,y-.2*k,z],[x,y+.2*k,z],R,rd,32);const bl=new THREE.Mesh(new THREE.SphereGeometry(R*1.35,32,20),rd);bl.position.set(x,y,z);add(bl);
+  [-.2,.2].forEach(d=>{cyl([x,y+d*k-.018*k,z],[x,y+d*k+.018*k,z],R*1.45,fl,32);for(let i=0;i<8;i++){const a=i*Math.PI/4;cyl([x+Math.cos(a)*R*1.25,y+d*k-.03*k,z+Math.sin(a)*R*1.25],[x+Math.cos(a)*R*1.25,y+d*k+.03*k,z+Math.sin(a)*R*1.25],.012*k,MAT.steel,10)}});
+  [-.12,.14].forEach(dy=>{cyl([x+R*1.1,y+dy*k,z+R*.3],[x+R*1.1,y+dy*k,z+R*1.6],.012*k,MAT.brass,10);
+   const gb=new THREE.Mesh(new THREE.CylinderGeometry(.055*k,.055*k,.025*k,32),MAT.steel);gb.rotation.x=Math.PI/2;gb.position.set(x+R*1.1,y+dy*k,z+R*1.6+.0125*k);add(gb);
+   const gf=new THREE.Mesh(new THREE.PlaneGeometry(.09*k,.09*k),gaugeTex('green'));gf.position.set(x+R*1.1,y+dy*k,z+R*1.6+.026*k);add(gf,false);gf.userData.noOutline=true});
+  cyl([x-R*1.2,y+.02*k,z],[x-R*2.6,y+.02*k,z],.012*k,MAT.brass,10);box([x-R*2.6-.07*k,y-.03*k,z-.05*k],[x-R*2.6,y+.1*k,z+.05*k],M('#e9e6dc',{roughness:.5}));
+  cyl([x+R*1.2,y-.06*k,z],[x+R*3.2,y-.06*k,z],.018*k,MAT.brass,12);cyl([x+R*3.2,y-.06*k,z],[x+R*3.2,y-.4*k,z],.018*k,MAT.brass,12);
+  const hw=new THREE.Mesh(new THREE.TorusGeometry(.045*k,.008*k,8,24),M('#c62f28',{roughness:.4}));hw.position.set(x+R*2.4,y,z);hw.rotation.x=Math.PI/2;add(hw);cyl([x+R*2.4,y-.06*k,z],[x+R*2.4,y,z],.008*k,MAT.steel,8);
+  if(o.plate!==false){const pl=new THREE.Mesh(new THREE.PlaneGeometry(.17,.06),texPanel(o.plate||'유수검지장치','#ffffff','#1f2a36',.17,.06));pl.position.set(x,y,z+R*1.36);add(pl,false);pl.userData.noOutline=true}
+  outlineFrom(n0)},
+ cage(p,o){/* 보호용 철망: min~max 상자의 네 옆면 철망 + 기둥·상부틀 */const a=o.min,b=o.max,st=o.step||.1,m=M('#6c757d',{metalness:.6,roughness:.4}),d=.006;
+  const faces=[[0,a[2]],[0,b[2]],[2,a[0]],[2,b[0]]];
+  for(const [ax,v] of faces){if(ax===0){for(let xx=a[0];xx<=b[0]+1e-6;xx+=st)cyl([xx,a[1],v],[xx,b[1],v],d,m,6);for(let yy=a[1];yy<=b[1]+1e-6;yy+=st)cyl([a[0],yy,v],[b[0],yy,v],d,m,6);}
+   else{for(let zz=a[2];zz<=b[2]+1e-6;zz+=st)cyl([v,a[1],zz],[v,b[1],zz],d,m,6);for(let yy=a[1];yy<=b[1]+1e-6;yy+=st)cyl([v,yy,a[2]],[v,yy,b[2]],d,m,6);}}
+  [[a[0],a[2]],[b[0],a[2]],[a[0],b[2]],[b[0],b[2]]].forEach(([xx,zz])=>box([xx-.02,a[1],zz-.02],[xx+.02,b[1],zz+.02],m));
+  box([a[0],b[1]-.02,a[2]],[b[0],b[1]+.02,b[2]],m);},
 };
 for(const o of (S.objects||[])){
  const _n0=sc.children.length;
