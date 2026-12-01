@@ -348,6 +348,10 @@
   {
    "date": "2026-12-01",
    "slug": "sprinkler-zone-alarm-valve"
+  },
+  {
+   "date": "2026-12-02",
+   "slug": "gaseous-hazmat-exemption"
   }
  ],
  "rotation": {
