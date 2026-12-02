@@ -1,0 +1,122 @@
+{
+ "w": 1200,
+ "title": "흔들림 방지 버팀대,",
+ "highlight": "횡·종방향 간격부터",
+ "subtitle": "횡방향 12 m · 종방향 24 m · 수직 8 m — 단부 거리도 같이 봅니다",
+ "badge": "소방시설의 내진설계 기준 제3조제26호~제28호 · 제9조 · 제10조 · 제11조 · 소방청고시 제2026-1호(2026. 3. 1. 시행)",
+ "rows": [
+  {
+   "h": 320,
+   "panels": [
+    {
+     "n": 1,
+     "title": "횡방향 버팀대",
+     "span": 6,
+     "scene": "p1.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "진행방향과 직각 하중",
+       "value": "좌우 6 m 포함 12 m"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "종방향 버팀대",
+     "span": 6,
+     "scene": "p2.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "진행방향 하중",
+       "value": "좌우 12 m 포함 24 m"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": 330,
+   "panels": [
+    {
+     "n": 3,
+     "title": "횡방향 — 간격과 단부",
+     "span": 12,
+     "scene": "p3.json",
+     "callout_w": 360,
+     "callout_top": 30,
+     "callouts": [
+      {
+       "label": "중심선 기준 최대간격",
+       "value": "12 m 이하"
+      },
+      {
+       "label": "마지막 버팀대 ~ 배관 단부",
+       "value": "1.8 m 이하"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": 300,
+   "panels": [
+    {
+     "n": 4,
+     "title": "종방향 — 간격과 단부",
+     "span": 12,
+     "scene": "p4.json",
+     "callout_w": 360,
+     "callout_top": 30,
+     "callouts": [
+      {
+       "label": "수평주행·교차배관 간격",
+       "value": "24 m 이하"
+      },
+      {
+       "label": "마지막 버팀대 ~ 배관 단부",
+       "value": "12 m 이하"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": 380,
+   "panels": [
+    {
+     "n": 5,
+     "title": "수직직선배관",
+     "span": 6,
+     "scene": "p5.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "길이 1 m 초과 최상부",
+       "value": "4방향 버팀대"
+      },
+      {
+       "label": "4방향 버팀대 사이",
+       "value": "8 m 이하"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title": "방향전환 600 mm",
+     "span": 6,
+     "scene": "p6.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "횡방향 버팀대를",
+       "value": "인접배관 종방향 겸용"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "AI(Claude) 작성 비축척 3D 개념도 · 노란색 = 횡방향(또는 4방향), 파란색 = 종방향 · 패널마다 해당 버팀대만 표시 · 수치는 국가법령정보센터 원문(2026. 12. 3. 확인)에 있는 것만 · 소방 실무 기준 노트"
+}
