@@ -1,0 +1,82 @@
+{
+ "w": 1200,
+ "title": "옥내소화전 방수구",
+ "highlight": "위치·높이",
+ "subtitle": "층마다 · 수평거리 25 m 이하 · 바닥에서 1.5 m 이하 · 호스 40/25 ㎜",
+ "badge": "옥내소화전설비의 화재안전기술기준(NFTC 102) 2.4.2 · 국립소방연구원공고 제2026-34호(2026. 7. 1. 시행)",
+ "rows": [
+  {
+   "h": 350,
+   "panels": [
+    {
+     "n": 1,
+     "title": "층마다 · 수평거리 (2.4.2.1)",
+     "span": 6,
+     "scene": "p1.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "각 부분에서 방수구까지",
+       "value": "25 m 이하"
+      },
+      {
+       "label": "설치 단위",
+       "value": "층마다"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "설치 높이 (2.4.2.2)",
+     "span": 6,
+     "scene": "p2.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "바닥으로부터",
+       "value": "1.5 m 이하"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": 350,
+   "panels": [
+    {
+     "n": 3,
+     "title": "호스 구경 (2.4.2.3·2.4.2.4)",
+     "span": 6,
+     "scene": "p3.json",
+     "callout_pos": "right",
+     "callout_w": 230,
+     "callout_top": 60,
+     "callouts": [
+      {
+       "label": "호스 구경(옥내소화전/호스릴)",
+       "value": "40 / 25 ㎜ 이상"
+      },
+      {
+       "label": "호스릴 노즐",
+       "value": "쉽게 개폐"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "복층형 공동주택 (2.4.2.1 단서)",
+     "span": 6,
+     "scene": "p4.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "세대 출입구가 있는 층에만",
+       "value": "설치 가능"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "AI(Claude) 작성 비축척 3D 개념도 · 함 내부(방수구·호스)는 단순화 · 조문·수치는 국가법령정보센터 원문(2026. 12. 7. 확인) · 생략: 배관·감압장치·방수구 설치 제외(2.8)"
+}
