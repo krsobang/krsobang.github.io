@@ -1,0 +1,94 @@
+{
+ "w": 1200,
+ "title": "제연구역은",
+ "highlight": "이렇게 나눕니다",
+ "subtitle": "1,000 ㎡ 이내 · 직경 60 m 원 안 · 거실과 통로는 각각 · 통로 60 m · 층마다",
+ "badge": "제연설비의 화재안전기술기준(NFTC 501) 2.1 · 국립소방연구원공고 제2024-52호(2024. 10. 1. 시행)",
+ "rows": [
+  {
+   "h": 360,
+   "panels": [
+    {
+     "n": 1,
+     "title": "면적·크기 (2.1.1.1·2.1.1.4)",
+     "span": 6,
+     "scene": "p1.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "하나의 제연구역 면적",
+       "value": "1,000 ㎡ 이내"
+      },
+      {
+       "label": "원 안에 들어갈 것",
+       "value": "직경 60 m"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "거실·통로 (2.1.1.2·2.1.1.3)",
+     "span": 6,
+     "scene": "p2.json",
+     "callout_pos": "right",
+     "callout_w": 220,
+     "callout_top": 70,
+     "callouts": [
+      {
+       "label": "거실과 통로(복도 포함)",
+       "value": "각각 구획"
+      },
+      {
+       "label": "통로 보행중심선 길이",
+       "value": "60 m 이하"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": 360,
+   "panels": [
+    {
+     "n": 3,
+     "title": "제연경계 (2.1.2.2)",
+     "span": 6,
+     "scene": "p3.json",
+     "callout_pos": "right",
+     "callout_w": 220,
+     "callout_top": 70,
+     "callouts": [
+      {
+       "label": "제연경계의 폭",
+       "value": "0.6 m 이상"
+      },
+      {
+       "label": "수직거리(단서 있음)",
+       "value": "2 m 이내"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "층 (2.1.1.5)",
+     "span": 6,
+     "scene": "p4.json",
+     "callout_pos": "right",
+     "callout_w": 220,
+     "callout_top": 70,
+     "callouts": [
+      {
+       "label": "하나의 제연구역",
+       "value": "2 이상의 층 X"
+      },
+      {
+       "label": "층 구분 불분명 부분",
+       "value": "별도 구획"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "AI(Claude) 작성 비축척 3D 개념도 · 바닥 크기·벽 위치는 예시 · 조문·수치는 국가법령정보센터 원문(2026. 12. 10. 확인)만 · 생략: 배출구·유입구·풍도·댐퍼·감지기"
+}
