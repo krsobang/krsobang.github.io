@@ -24,7 +24,8 @@ def convert(p):
     if p.get('subtitle'):
         out.append(f'<p style="color:{GRAY}">{html.escape(p["subtitle"])}</p>')
     if p.get('oneline'):
-        out.append(f'<p style="border-left:4px solid {RED};background:#f6f7f9;padding:12px 14px;font-size:17px"><b>한 줄 요약</b> — {_inline(p["oneline"])}</p>')
+        # 2026-12-10 사용자 지시: <p>에 배경·왼쪽 테두리를 주면 네이버에서 상자 옆으로 흰 줄이 생김 → 한 칸 표로 만든다
+        out.append(f'<table style="border-collapse:collapse;width:100%"><tr><td style="border:none;border-left:4px solid {RED};background:#f6f7f9;padding:12px 14px;font-size:17px"><b>한 줄 요약</b> — {_inline(p["oneline"])}</td></tr></table>')
     if p.get('why'):
         out.append(f'<p><b>왜?</b> {_inline(p["why"])}</p>')
     tiles = [p[k] for k in ('tile1', 'tile2', 'tile3') if p.get(k)]
@@ -51,8 +52,8 @@ def convert(p):
         d.replace_with(new)
     for tl in soup.select('.tl'):               # 타임라인 → 한 줄
         steps = [' '.join(st.get_text(' ').split()) for st in tl.select('.st')]
-        np_ = soup.new_tag('p'); np_['style'] = 'background:#f6f7f9;padding:10px 12px'
-        np_.append(BeautifulSoup(' → '.join(f'<b>{html.escape(s)}</b>' for s in steps), 'html.parser'))
+        np_ = BeautifulSoup('<table style="border-collapse:collapse;width:100%"><tr><td style="border:none;background:#f6f7f9;padding:10px 12px">'
+                            + ' → '.join(f'<b>{html.escape(s)}</b>' for s in steps) + '</td></tr></table>', 'html.parser')
         tl.replace_with(np_)
     for el in soup.select('.rule'):
         el['style'] = f'border:3px solid {RED};padding:12px 14px;margin:12px 0'
@@ -110,7 +111,7 @@ PAGE = '''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name=
 <div class="how"><ol><li>네이버 글쓰기를 열고 <b>초록 버튼</b> → 제목 칸에 <b>Ctrl+V</b></li>
 <li>초록 버튼을 <b>한 번 더</b> → 본문에 <b>Ctrl+V</b></li>
 <li>그림이 빠졌으면 <b>그림 모두 받기</b> → 압축을 풀어 네이버 사진 올리기</li>
-<li>카테고리 「{cat}」 선택 → <b>AI 활용 표시</b> 확인 → 발행</li></ol></div>
+<li>카테고리 「{cat}」 선택 → 발행</li></ol></div>
 <div class="box"><div id="t" style="font-size:24px;font-weight:bold">{title}</div></div>
 <div class="box" id="c">{body}</div>
 <script>

@@ -35,6 +35,6 @@ for a,b in ((0,40),(40,80)):
     ax.text((a+b)/2,-6.5,'통로 구역 보행중심선 40 m ≤ 60 m',ha='center',fontsize=11.5,color='#1e7d3a',fontweight='bold')
 ax.text(L,-8.8,'회색 굵은 선 = 제연경계 또는 벽(예시)',ha='right',fontsize=10.5,color='#5d6670')
 for a in axs: a.set_xlim(-3,L+3)
-fig.text(0.5,0.015,'그림 1. NFTC 501 2.1.1 제연구역 구획 — 평면 개념도. 바닥 크기·통로 폭·구획 위치는 설명용 예시이며 판정용 도면이 아니다. 빨간 점선 = 통로 보행중심선. AI(Claude) 작성 비축척',ha='center',fontsize=10,color='#555',wrap=True)
+fig.text(0.5,0.015,'그림 1. NFTC 501 2.1.1 제연구역 구획 — 평면 개념도. 바닥 크기·통로 폭·구획 위치는 설명용 예시이며 판정용 도면이 아니다. 빨간 점선 = 통로 보행중심선. 비축척 개념도',ha='center',fontsize=10,color='#555',wrap=True)
 plt.subplots_adjust(hspace=0.08,bottom=0.05,top=0.98)
 plt.savefig('fig1.png',bbox_inches='tight',facecolor='white')

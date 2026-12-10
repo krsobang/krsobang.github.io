@@ -15,7 +15,7 @@ poster.json 예:
       {"n": 2, "title": "...", "span": 5, "image": "x.png", "callouts": [...]}
     ]}
   ],
-  "footer": "AI 작성 비축척 개념도 · 수치는 원문 확인값만 · 소방 실무 기준 노트"
+  "footer": "비축척 개념도 · 수치는 원문 확인값만 · 소방 실무 기준 노트"
 }
 panel.callout_pos: "right"(기본, 패널 오른쪽 세로 칼럼) | "overlay"(사진 위 좌상단 박스들)
 """
@@ -93,7 +93,7 @@ def build_html(P, imgs):
             if pn.get('caption'): out.append('<div class="cap">%s</div>' % E(pn['caption']))
             out.append('</div>')
         out.append('</div>')
-    out.append('<div class="ft">%s</div></div></body></html>' % E(P.get('footer', 'AI 작성 비축척 개념도 · 수치는 공식 원문에서 확인한 값만 표시')))
+    out.append('<div class="ft">%s</div></div></body></html>' % E(P.get('footer', '비축척 개념도 · 수치는 공식 원문에서 확인한 값만 표시')))
     return ''.join(out)
 
 

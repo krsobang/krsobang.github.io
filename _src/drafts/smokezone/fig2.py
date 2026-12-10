@@ -29,6 +29,6 @@ ax.text(4.3,2.7,'제연경계벽',fontsize=11.5,color='#1f3150',fontweight='bold
 dim(ax,3.75,3.1,2.5,'폭 0.6 m 이상',side=-1)
 dim(ax,3.75,2.5,0.0,'수직거리 2 m 이내',side=-1)
 ax.text(4,4.15,'(나) 반자 아래로 제연경계벽을 내리는 경우',ha='center',fontsize=13.5,fontweight='bold',color='#1f3150')
-fig.text(0.5,0.0,'그림 2. 제연경계의 폭·수직거리 재는 곳 — 원문 정의(1.7.1.5) "제연경계가 면한 천장 또는 반자로부터 그 제연경계의 수직하단 끝부분까지", (1.7.1.6) "제연경계의 하단 끝으로부터 그 수직한 하부 바닥면까지".\n2.1.2.2 단서: 구조상 불가피한 경우는 수직거리 2 m를 초과할 수 있다. AI(Claude) 작성 비축척 단면 개념도',ha='center',fontsize=9.8,color='#555')
+fig.text(0.5,0.0,'그림 2. 제연경계의 폭·수직거리 재는 곳 — 원문 정의(1.7.1.5) "제연경계가 면한 천장 또는 반자로부터 그 제연경계의 수직하단 끝부분까지", (1.7.1.6) "제연경계의 하단 끝으로부터 그 수직한 하부 바닥면까지".\n2.1.2.2 단서: 구조상 불가피한 경우는 수직거리 2 m를 초과할 수 있다. 비축척 단면 개념도',ha='center',fontsize=9.8,color='#555')
 plt.subplots_adjust(bottom=0.1,wspace=0.05)
 plt.savefig('fig2.png',bbox_inches='tight',facecolor='white')

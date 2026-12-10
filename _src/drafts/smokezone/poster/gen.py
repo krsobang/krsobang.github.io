@@ -57,5 +57,5 @@ P={"w":1200,"title":"제연구역은","highlight":"이렇게 나눕니다","subt
    "callouts":[{"label":"제연경계의 폭","value":"0.6 m 이상"},{"label":"수직거리(단서 있음)","value":"2 m 이내"}]},
   {"n":4,"title":"층 (2.1.1.5)","span":6,"scene":"p4.json","callout_pos":"right","callout_w":220,"callout_top":70,
    "callouts":[{"label":"하나의 제연구역","value":"2 이상의 층 X"},{"label":"층 구분 불분명 부분","value":"별도 구획"}]}]}],
-"footer":"AI(Claude) 작성 비축척 3D 개념도 · 바닥 크기·벽 위치는 예시 · 조문·수치는 국가법령정보센터 원문(2026. 12. 10. 확인)만 · 생략: 배출구·유입구·풍도·댐퍼·감지기"}
+"footer":"비축척 3D 개념도 · 바닥 크기·벽 위치는 예시 · 조문·수치는 국가법령정보센터 원문(2026. 12. 10. 확인)만 · 생략: 배출구·유입구·풍도·댐퍼·감지기"}
 json.dump(P,open('poster.json','w'),ensure_ascii=False,indent=1)
