@@ -23,6 +23,9 @@ def check_no_pipe_through_beam(spec):
     for o in spec.get('objects', []):
         if o.get('type') in ('pipe', 'rod'):
             segs.append((o['type'], o['from'], o['to'], o.get('dia', 0.05) / 2))
+        elif o.get('type') == 'hanger':   # 2026-12-15 행거봉(배관 위~top)도 검사
+            x, y, z = o['pos']; r0 = o.get('dia', 0.06) / 2
+            segs.append(('hanger', [x, y + r0 + 0.02, z], [x, o.get('top', y + 0.5), z], 0.006))
         elif o.get('type') == 'flex':
             P = o['pts']
             segs += [('flex', P[i], P[i + 1], o.get('dia', 0.05) / 2) for i in range(len(P) - 1)]

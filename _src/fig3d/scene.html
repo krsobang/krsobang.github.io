@@ -90,14 +90,38 @@ if(S.room){const [x0,x1]=S.room.x,[y0,y1]=S.room.y,[z0,z1]=S.room.z,t=.08;
  if(S.room.left!==false) box([x0-t,y0,z0],[x0,y1,z1],MAT.wall2);// left wall
  if(S.room.ceiling!==false){box([x0,y1,z0],[x1,y1+(S.room.slab||.25),z1],MAT.slab);}
 }
+
+// 2026-12-15 사용자 지시: 3D 그림 디테일 강화 — 헤드(나사부·육각부·프레임 암·감열 유리벌브·디플렉터 톱니), 배관 이음쇠·행거
+function headModel(p,dir){const [x,y,z]=p;const at=t=>[x,y-dir*(.30-t),z];const B=MAT.brass;
+ const bright=M('#e8c46a',{metalness:.85,roughness:.25});
+ cyl(at(0),at(.055),.012,B);for(let i=0;i<4;i++){const q=at(.008+i*.012);const r=new THREE.Mesh(new THREE.TorusGeometry(.0125,.0022,6,20),B);r.position.set(...q);r.rotation.x=Math.PI/2;add(r)}
+ cyl(at(.055),at(.10),.024,bright,6);
+ [-1,1].forEach(sg=>{const A=at(.10),Bp=at(.165),C=at(.235);
+  cyl([x+sg*.020,A[1],z],[x+sg*.027,Bp[1],z],.0055,bright,10);cyl([x+sg*.027,Bp[1],z],[x+sg*.007,C[1],z],.0055,bright,10)});
+ cyl(at(.232),at(.252),.008,bright,12);
+ const red=M('#d6262b',{transparent:true,opacity:.78,roughness:.1,metalness:0});
+ cyl(at(.112),at(.226),.0072,red,16);[.112,.226].forEach(t=>{const s2=new THREE.Mesh(new THREE.SphereGeometry(.0072,14,10),red);s2.position.set(...at(t));add(s2)});
+ cyl(at(.100),at(.110),.010,bright,14);
+ const dp=at(.258);disk(dp,.038,.006,bright);
+ for(let i=0;i<16;i++){const g=i/16*Math.PI*2+.1;const tb=new THREE.Mesh(new THREE.BoxGeometry(.016,.006,.008),bright);
+  tb.position.set(x+Math.cos(g)*.045,dp[1],z+Math.sin(g)*.045);tb.rotation.y=-g;add(tb)}}
 // ---- objects ----
 const DEV={
- head_pendent(p){const [x,y,z]=p;cyl([x,y+.30,z],[x,y+.17,z],.018,MAT.brass);disk([x,y+.15,z],.03,.04,MAT.brass);
-  cyl([x-.022,y+.14,z],[x-.012,y+.02,z],.006,MAT.brass);cyl([x+.022,y+.14,z],[x+.012,y+.02,z],.006,MAT.brass);
-  cyl([x,y+.13,z],[x,y+.03,z],.008,M('#d93a2b',{transparent:true,opacity:.85}));disk([x,y,z],.05,.008,MAT.brass)},
- head_upright(p){const [x,y,z]=p;cyl([x,y-.30,z],[x,y-.17,z],.018,MAT.brass);disk([x,y-.15,z],.03,.04,MAT.brass);
-  cyl([x-.022,y-.14,z],[x-.012,y-.02,z],.006,MAT.brass);cyl([x+.022,y-.14,z],[x+.012,y-.02,z],.006,MAT.brass);
-  cyl([x,y-.13,z],[x,y-.03,z],.008,M('#d93a2b',{transparent:true,opacity:.85}));disk([x,y,z],.05,.008,MAT.brass)},
+ head_pendent(p){headModel(p,-1)},
+ head_upright(p){headModel(p,1)},
+ coupling(p,o){const [x,y,z]=p,r=(o.dia||.06)/2,ax=o.axis||'x';const d=ax==='x'?[.03,0,0]:ax==='z'?[0,0,.03]:[0,.03,0];
+  const R=M(o.color||'#c8312a',{roughness:.45,metalness:.3});cyl([x-d[0],y-d[1],z-d[2]],[x+d[0],y+d[1],z+d[2]],r*1.35,R,20);
+  const bb=ax==='y'?[r*1.4,0,0]:[0,r*1.6,0];[-1,1].forEach(sg=>{cyl([x+sg*bb[0]-d[0]*.6,y+sg*bb[1]-d[1]*.6,z-d[2]*.6],[x+sg*bb[0]+d[0]*.6,y+sg*bb[1]+d[1]*.6,z+d[2]*.6],.006,MAT.steel,8)})},
+ tee(p,o){const [x,y,z]=p,r=(o.dia||.06)/2;const R=M(o.color||'#c8312a',{roughness:.45,metalness:.3});
+  const s2=new THREE.Mesh(new THREE.SphereGeometry(r*1.25,20,14),R);s2.position.set(x,y,z);add(s2);
+  (o.dirs||[[1,0,0],[-1,0,0],[0,-1,0]]).forEach(dv=>cyl([x,y,z],[x+dv[0]*r*2.2,y+dv[1]*r*2.2,z+dv[2]*r*2.2],r*1.2,R,20))},
+ elbow(p,o){const [x,y,z]=p,r=(o.dia||.06)/2;const R=M(o.color||'#c8312a',{roughness:.45,metalness:.3});
+  const s2=new THREE.Mesh(new THREE.SphereGeometry(r*1.2,20,14),R);s2.position.set(x,y,z);add(s2);
+  (o.dirs||[[1,0,0],[0,1,0]]).forEach(dv=>cyl([x,y,z],[x+dv[0]*r*2,y+dv[1]*r*2,z+dv[2]*r*2],r*1.15,R,20))},
+ hanger(p,o){const [x,y,z]=p,r=(o.dia||.06)/2,top=o.top||(y+.5),ax=o.axis||'x';const G=M('#9aa3ab',{metalness:.7,roughness:.35});
+  cyl([x,y+r+.02,z],[x,top,z],.006,G,10);disk([x,top-.01,z],.03,.02,G);
+  const ring=new THREE.Mesh(new THREE.TorusGeometry(r+.012,.007,8,24),G);ring.position.set(x,y,z);if(ax==='x')ring.rotation.y=Math.PI/2;add(ring);
+  box([x-.012,y+r+.005,z-.012],[x+.012,y+r+.03,z+.012],G)},
  head_sidewall(p){const [x,y,z]=p;cyl([x,y,z-.18],[x,y,z-.05],.016,MAT.brass);box([x-.04,y-.01,z-.01],[x+.04,y+.01,z+.05],MAT.brass)},
  smoke_detector(p){const [x,y,z]=p;disk([x,y-.015,z],.06,.03,MAT.white);disk([x,y-.04,z],.05,.025,MAT.white)},
  heat_detector(p){const [x,y,z]=p;disk([x,y-.012,z],.055,.024,MAT.white);disk([x,y-.035,z],.03,.025,MAT.steel)},
