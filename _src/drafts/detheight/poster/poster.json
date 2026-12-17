@@ -1,0 +1,111 @@
+{
+ "w": 1200,
+ "title": "감지기는",
+ "highlight": "부착 높이",
+ "subtitle": "천장이 높아질수록 쓸 수 있는 감지기가 줄어듭니다",
+ "badge": "NFTC 203 2.4.1 · 표 2.4.1 · 국립소방연구원공고 제2026-10호(2026. 3. 1. 시행)",
+ "rows": [
+  {
+   "h": 360,
+   "panels": [
+    {
+     "n": 1,
+     "title": "4 m 미만",
+     "span": 12,
+     "scene": "p1.json",
+     "callout_w": 360,
+     "callout_top": 40,
+     "callouts": [
+      {
+       "label": "표 2.4.1",
+       "value": "열·연기·불꽃 모두"
+      },
+      {
+       "label": "정온식(스포트형·감지선형)",
+       "value": "종별 제한 없음"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": 330,
+   "panels": [
+    {
+     "n": 2,
+     "title": "4 m 이상 8 m 미만",
+     "span": 6,
+     "scene": "p2.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "정온식",
+       "value": "특종 · 1종"
+      },
+      {
+       "label": "이온화식 · 광전식",
+       "value": "1종 · 2종"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "8 m 이상 15 m 미만",
+     "span": 6,
+     "scene": "p3.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "스포트형 열감지기",
+       "value": "표에 없음"
+      },
+      {
+       "label": "차동식",
+       "value": "분포형만"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": 330,
+   "panels": [
+    {
+     "n": 4,
+     "title": "15 m 이상 20 m 미만",
+     "span": 6,
+     "scene": "p4.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "이온화식 · 광전식",
+       "value": "1종"
+      },
+      {
+       "label": "2.4.2.4",
+       "value": "연기감지기 설치 장소"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "20 m 이상",
+     "span": 6,
+     "scene": "p5.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "불꽃 · 광전식(분리형·공기흡입형)",
+       "value": "아날로그"
+      },
+      {
+       "label": "비고 2",
+       "value": "감광율 5 %/m 미만"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "비축척 3D 개념도 · 감지기 크기는 보이도록 과장, 천장 높이는 예시 · 조문·수치는 국가법령정보센터 원문(2026. 12. 18. 확인)만 · 생략: 복합형·분포형 상세, 2.4.1 단서 장소"
+}

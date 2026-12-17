@@ -1,0 +1,94 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>천장이 높아지면 감지기도 바뀝니다 — 부착 높이별 감지기 고르기(NFTC 203 2.4.1) | 소방 실무 기준 노트</title><meta name="description" content="NFTC 203 표 2.4.1 부착 높이별 감지기 종류(4·8·15·20 m 구간)를 원문 표 그대로 보여 주고 감지기 종류별로 다시 정리합니다. 2.4.1 단서(지하층·무창층·40 ㎡ 미만·2.3 m 이하 장소의 적응성 감지기 8종), 2.4.2.4(15~20 m 연기감지기), 표 2.4.3.5·2.4.3.10.1(높이별 바닥면적)과 2.4.5.1(20 m 이상 설치 제외)도 함께 봅니다."><style>
+:root{--fg:#1f2328;--muted:#5d6670;--line:#e2e5e9;--accent:#1d4f7a;--red:#c00000;--bg:#fff;--soft:#f6f7f9}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--fg:#e6e8eb;--muted:#a3abb4;--line:#30363d;--accent:#7fb2e5;--bg:#16191d;--soft:#1e2227}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.75 "Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+a{color:var(--accent)}header.site{border-bottom:1px solid var(--line)}header.site .in,main,footer .in{max-width:780px;margin:0 auto;padding:0 16px}
+header.site .in{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;padding-top:14px;padding-bottom:10px}
+header.site .brand{font-weight:700;font-size:1.15em;color:var(--fg);text-decoration:none}nav a{color:var(--muted);text-decoration:none;font-size:.92em;margin-right:12px}nav a:hover{color:var(--accent)}
+main{padding-top:22px;padding-bottom:40px}h1{font-size:1.6em;line-height:1.35;margin:.2em 0 .3em}h2{font-size:1.15em;margin-top:1.8em;border-bottom:1px solid var(--line);padding-bottom:4px}
+.meta{color:var(--muted);font-size:.9em}.rule{border:3px solid var(--red);padding:14px 16px;margin:14px 0;border-radius:2px}.rule p{margin:.4em 0}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:.95em}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left}th{background:var(--soft)}
+img{max-width:100%;height:auto;background:#fff;border:1px solid var(--line)}figure{margin:16px 0}.note{font-size:.88em;color:var(--muted)}
+.ai{display:inline-block;font-size:.8em;border:1px solid var(--line);border-radius:3px;padding:1px 6px;color:var(--muted);margin-left:6px}
+ul.list{list-style:none;padding:0}ul.list li{padding:14px 0;border-bottom:1px solid var(--line)}ul.list a.t{font-weight:700;font-size:1.08em;text-decoration:none;color:var(--fg)}ul.list a.t:hover{color:var(--accent)}
+.hero{background:var(--soft);border-radius:12px;padding:18px 20px;margin:4px 0 16px}.hero h1{margin:.2em 0 .2em}
+.chip{display:inline-block;border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:1px 10px;font-size:.82em;margin:0 4px 6px 0;color:var(--muted)}
+.one{background:var(--bg);border-left:4px solid var(--red);border-radius:6px;padding:12px 14px;margin:12px 0 8px;font-size:1.08em}.why{margin:0}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 8px}@media(max-width:640px){.tiles{grid-template-columns:1fr}}
+.tile{border:1px solid var(--line);border-radius:8px;padding:12px 14px}.tile .k{font-size:.8em;color:var(--muted)}.tile .v{font-size:1.3em;font-weight:800;line-height:1.3}.tile .s{font-size:.82em;color:var(--muted)}
+.red{color:var(--red);font-weight:700}td.chg{background:rgba(192,0,0,.05)}
+.tl{display:flex;align-items:flex-start;margin:8px 0 4px}.st{flex:1;text-align:center;position:relative;font-size:.9em}
+.st:before{content:"";position:absolute;top:9px;left:0;right:0;height:3px;background:var(--line)}.st:first-child:before{left:50%}.st:last-child:before{right:50%}
+.dot{width:20px;height:20px;border-radius:50%;background:var(--bg);border:3px solid #6b7783;margin:0 auto 6px;position:relative}.st.now .dot{border-color:var(--red);background:var(--red)}
+details{border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:8px 0}summary{font-weight:700;cursor:pointer}
+
+.tags{margin-top:28px;padding-top:12px;border-top:1px solid var(--line)}.tags span{display:inline-block;font-size:.85em;color:var(--accent);background:var(--soft);border-radius:12px;padding:2px 10px;margin:3px 4px 3px 0}
+table.check td{vertical-align:top}
+.cat{font-size:.82em;color:var(--accent);margin-right:8px}footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85em}footer .in{padding-top:14px;padding-bottom:24px}
+</style></head><body>
+<header class="site"><div class="in"><a class="brand" href="../index.html">소방 실무 기준 노트</a><nav><a href="../category/law.html">소방 법개정</a><a href="../category/seismic.html">소방 내진개정</a><a href="../category/guide.html">소방시설 지침</a><a href="../category/edu.html">교육 및 해설서</a><a href="../category/qa.html">질의·해석사례</a><a href="../category/forms.html">각종서류</a></nav></div></header>
+<main><div class="hero"><span class="chip"><a href="../category/edu.html" style="color:inherit;text-decoration:none">교육 및 해설서</a></span><span class="chip">국립소방연구원공고 제2026-10호 (2026. 3. 1. 시행)</span><span class="chip">기준일 2026-12-18</span><h1>천장이 높아지면 감지기도 바뀝니다 — 부착 높이별 감지기 고르기(NFTC 203 2.4.1)</h1><div class="meta">자동화재탐지설비 및 시각경보장치의 화재안전기술기준(NFTC 203) 2.4.1·표 2.4.1·2.4.2.4·표 2.4.3.5·표 2.4.3.10.1 / NFPC 203 제7조제1항</div><div class="one"><b>한 줄 요약</b> — 감지기는 <b>부착 높이</b>에 따라 표 2.4.1의 감지기를 씁니다. <b>8 m 이상</b>이면 스포트형 열감지기가 표에 없고, <b>15 m 이상 20 m 미만</b>은 이온화식·광전식 <b>1종</b>, <b>20 m 이상</b>은 <b>불꽃감지기</b>와 <b>광전식(분리형·공기흡입형) 중 아날로그방식</b>만 남습니다.</div><p class="why"><b>왜?</b> 천장이 높을수록 열·연기가 감지기까지 덜 모이므로, 높이 구간마다 쓸 수 있는 감지기 종류·종별을 표로 정해 둔 것입니다(일반적 해석).</p></div><div class="tiles"><div class="tile"><div class="k">4 m 이상 8 m 미만</div><div class="v">정온식 <span class="red">특종·1종</span></div><div class="s">이온화식·광전식 1종·2종</div></div><div class="tile"><div class="k">15 m 이상 20 m 미만</div><div class="v"><span class="red">1종</span>만</div><div class="s">이온화식·광전식 · 연기복합형 · 불꽃</div></div><div class="tile"><div class="k">20 m 이상</div><div class="v"><span class="red">불꽃 · 아날로그</span></div><div class="s">광전식(분리형·공기흡입형), 감광율 5 %/m 미만</div></div></div><figure><img loading="lazy" src="../assets/img/2026-12-18-detector-mounting-height/fig0.png" alt="부착 높이별 감지기 요약 인포그래픽: 4 m 미만 열·연기·불꽃 모두, 4~8 m 정온식 특종·1종과 이온화식·광전식 1·2종, 8~15 m 스포트형 열감지기 없음·차동식은 분포형만, 15~20 m 1종, 20 m 이상 불꽃·광전식 분리형·공기흡입형 아날로그 5개 패널"><figcaption>한눈에 보기 — 비축척 3D 개념도, 조문·수치는 원문 확인값만</figcaption></figure>
+
+<h2>1. 공식 기준 원문 (NFTC 203, 현행)</h2>
+<div class="rule">
+<p>2.4.1 자동화재탐지설비의 감지기는 <b>부착 높이에 따라 다음 표 2.4.1에 따른 감지기</b>를 설치해야 한다. 다만, 지하층ㆍ무창층 등으로서 환기가 잘되지 아니하거나 실내면적이 <b>40 ㎡ 미만</b>인 장소, 감지기의 부착면과 실내 바닥과의 거리가 <b>2.3 m 이하</b>인 곳으로서 일시적으로 발생한 열ㆍ연기 또는 먼지 등으로 인하여 화재신호를 발신할 우려가 있는 장소(2.2.2 본문에 따른 수신기를 설치한 장소를 제외한다)에는 다음의 기준에서 정한 감지기 중 적응성이 있는 감지기를 설치해야 한다.<br>
+(1) 불꽃감지기 (2) 정온식감지선형감지기 (3) 분포형감지기 (4) 복합형감지기 (5) 광전식분리형감지기 (6) 아날로그방식의 감지기 (7) 다신호방식의 감지기 (8) 축적방식의 감지기</p>
+<p>2.4.2.4 (연기감지기를 설치해야 하는 장소) 천장 또는 반자의 높이가 <b>15 m 이상 20 m 미만</b>의 장소</p>
+<p>2.4.5.1 (감지기를 설치하지 않을 수 있는 장소) 천장 또는 반자의 높이가 <b>20 m 이상</b>인 장소. 다만, 2.4.1 단서의 감지기로서 부착 높이에 따라 적응성이 있는 장소는 제외한다.</p>
+</div>
+<p class="note"><b>성능기준:</b> 「자동화재탐지설비 및 시각경보장치의 화재안전성능기준(NFPC 203)」(소방청고시 제2025-26호, 2026. 3. 1. 시행) 제7조제1항도 "감지기는 부착 높이에 따라 다음 표에 따른 감지기를 설치하여야 한다"로 시작하고, 단서와 8개 감지기 목록이 같습니다(단서의 수신기 인용만 "제5조제2항 본문").</p>
+<h3>원문 표 이미지</h3>
+<figure><img loading="lazy" src="../assets/img/2026-12-18-detector-mounting-height/src1.png" alt="NFTC 203 표 2.4.1 부착 높이에 따른 감지기의 종류 원문 표: 4 m 미만, 4 m 이상 8 m 미만, 8 m 이상 15 m 미만, 15 m 이상 20 m 미만, 20 m 이상 구간과 비고 1·2" style="max-width:560px"><figcaption>표 2.4.1 부착 높이에 따른 감지기의 종류 — 국가법령정보센터 본문에 게시된 표 이미지(원본 그대로, 2배 확대), 2026. 12. 18. 확인, 국립소방연구원공고 제2026-10호</figcaption></figure>
+
+<h2>2. 적용 조건</h2>
+<table class="check"><tr><th style="width:17%">부착 높이</th><th>표 2.4.1에 있는 감지기(원문)</th><th style="width:30%">볼 것</th></tr>
+<tr><td>4 m 미만</td><td>차동식(스포트형, 분포형), 보상식 스포트형, 정온식(스포트형, 감지선형), 이온화식 또는 광전식(스포트형, 분리형, 공기흡입형), 열복합형, 연기복합형, 열연기복합형, 불꽃감지기</td><td>종별 제한 표시 없음</td></tr>
+<tr><td>4 m 이상 8 m 미만</td><td>차동식(스포트형, 분포형), 보상식 스포트형, 정온식(스포트형, 감지선형) <b>특종 또는 1종</b>, 이온화식 <b>1종 또는 2종</b>, 광전식(스포트형, 분리형, 공기흡입형) <b>1종 또는 2종</b>, 열복합형, 연기복합형, 열연기복합형, 불꽃감지기</td><td>정온식 2종은 표에 없음</td></tr>
+<tr><td>8 m 이상 15 m 미만</td><td>차동식 <b>분포형</b>, 이온화식 1종 또는 2종, 광전식(스포트형, 분리형, 공기흡입형) 1종 또는 2종, 연기복합형, 불꽃감지기</td><td>스포트형 열감지기·열복합형은 표에 없음</td></tr>
+<tr><td>15 m 이상 20 m 미만</td><td>이온화식 <b>1종</b>, 광전식(스포트형, 분리형, 공기흡입형) <b>1종</b>, 연기복합형, 불꽃감지기</td><td>2.4.2.4 연기감지기 설치 장소이기도 함</td></tr>
+<tr><td>20 m 이상</td><td><b>불꽃감지기</b>, 광전식(분리형, 공기흡입형)중 <b>아날로그방식</b></td><td>비고 2: 공칭감지농도 하한값 감광율 5 %/m 미만</td></tr>
+<tr><td>비고 1</td><td colspan="2">감지기별 부착 높이 등에 대하여 별도로 형식승인을 받은 경우에는 그 성능인정 범위 내에서 사용할 수 있다.</td></tr></table>
+<p><b>단서 장소(2.4.1 단서).</b> 지하층·무창층 등으로 환기가 잘 안 되거나 실내면적 40 ㎡ 미만, 부착면~바닥 2.3 m 이하인 곳으로서 일시적인 열·연기·먼지로 비화재보 우려가 있는 장소에는 (1)~(8) 감지기 중 적응성 있는 것을 씁니다. 다만 2.2.2 본문에 따라 <b>축적기능 등이 있는 수신기</b>를 설치한 장소는 이 단서에서 빠집니다. 거꾸로 2.2.2 단서는 2.4.1 단서 감지기를 설치하면 축적기능 수신기가 아니어도 된다고 정합니다.</p>
+
+<h2>3. 그림으로 보기</h2>
+<figure><img loading="lazy" src="../assets/img/2026-12-18-detector-mounting-height/fig1.png" alt="감지기 종류 11개 행과 부착 높이 5개 구간 열로 표 2.4.1을 다시 배열한 표. 불꽃감지기만 모든 구간에 있고, 20 m 이상은 광전식 분리형·공기흡입형 아날로그방식과 불꽃감지기만 있음"></figure>
+<p>스포트형 열감지기는 높이마다 설치 면적도 함께 봐야 합니다. 표 2.4.3.5는 4 m 미만과 4 m 이상 8 m 미만 두 구간만 있고, 연기감지기 표 2.4.3.10.1은 4 m 미만과 4 m 이상 20 m 미만 두 구간입니다.</p>
+<figure><img loading="lazy" src="../assets/img/2026-12-18-detector-mounting-height/src2.png" alt="NFTC 203 표 2.4.3.5 부착 높이 및 특정소방대상물의 구분에 따른 차동식·보상식·정온식스포트형감지기의 종류(바닥면적 ㎡): 4 m 미만 내화구조 90·70·90·70·70·60·20, 기타 구조 50·40·50·40·40·30·15, 4 m 이상 8 m 미만 내화구조 45·35·45·35·35·30·-, 기타 구조 30·25·30·25·25·15·-"><figcaption>표 2.4.3.5 — 스포트형 열감지기 1개당 바닥면적(㎡). 국가법령정보센터 게시 표 이미지(원본 그대로, 2배 확대), 2026. 12. 18. 확인</figcaption></figure>
+<figure><img loading="lazy" src="../assets/img/2026-12-18-detector-mounting-height/src3.png" alt="NFTC 203 표 2.4.3.10.1 부착 높이에 따른 연기감지기의 종류(바닥면적 ㎡): 4 m 미만 1종 및 2종 150, 3종 50 / 4 m 이상 20 m 미만 1종 및 2종 75, 3종 없음" style="max-width:480px"><figcaption>표 2.4.3.10.1 — 연기감지기 1개당 바닥면적(㎡). 국가법령정보센터 게시 표 이미지(원본 그대로, 2배 확대), 2026. 12. 18. 확인</figcaption></figure>
+<p class="note">맨 위 그림은 <b>비축척 개념도</b>입니다. 천장 높이·실 크기는 예시이고 감지기는 보이도록 크게 그렸습니다. 감지기 간격·배선·경계구역은 생략했습니다. 설치 적합 판정용 도면이 아닙니다.</p>
+<p><b>판단 기준점 주의:</b> ① 표 2.4.1은 "<b>부착 높이</b>", 2.4.2.4와 2.4.5.1은 "<b>천장 또는 반자의 높이</b>"라고 씁니다. 부착 높이는 바닥에서 감지기를 붙이는 면(천장·반자)까지로 보고 보통 같은 값이지만, 경사 천장·단차 천장처럼 실 안에서 높이가 다르면 감지기마다 부착 위치의 높이로 따로 확인합니다(일반적 해석). ② 구간 경계는 "미만·이상"으로 나뉩니다. 정확히 8 m면 "8 m 이상 15 m 미만" 구간입니다. ③ 20 m 이상은 2.4.5.1로 감지기를 "설치하지 않을 수 있는" 장소지만, 단서에 따라 2.4.1 단서 감지기 중 그 높이에 적응성이 있는 것(표상 불꽃감지기·광전식 분리형·공기흡입형 아날로그)을 쓸 수 있는 장소는 제외 대상이 아닙니다(감지기 설치 제외 장소 해설 글 참고). ④ 비고 1에 따라 높이를 따로 형식승인 받은 제품은 성능인정 범위까지 쓸 수 있으므로 제품 승인서의 부착 높이 범위를 확인합니다.</p>
+
+<h2>4. 단계별 확인사항</h2>
+<table class="check"><tr><th style="width:22%">단계</th><th>확인할 것</th></tr>
+<tr><td><b>설계</b></td><td>실별 천장·반자 높이를 단면도에서 읽어 높이 구간 표기 → 표 2.4.1에서 감지기 종류·종별 선정 → 15~20 m는 연기감지기(2.4.2.4)·1종 → 20 m 이상은 불꽃 또는 광전식 분리형·공기흡입형 아날로그(감광율 5 %/m 미만) → 2.4.1 단서 장소(지하층·무창층, 40 ㎡ 미만, 2.3 m 이하) 여부와 축적기능 수신기 사용 여부 함께 결정 → 스포트형은 표 2.4.3.5·2.4.3.10.1 바닥면적으로 수량 산정</td></tr>
+<tr><td><b>시공</b></td><td>자재 승인 때 감지기 종별(특종·1종·2종·3종)과 아날로그 여부가 설계와 같은지, 비고 1 제품은 형식승인 성능인정 범위(부착 높이) 확인. 반자 높이가 설계와 달라지면(반자 생략·노출 천장 변경 등) 구간 다시 확인</td></tr>
+<tr><td><b>감리</b></td><td>단면도 높이와 실제 시공 높이 대조, 같은 실에 높이가 다른 부분(로비·아트리움·계단실 상부) 누락 여부, 8 m 이상 구간에 스포트형 열감지기가 들어가지 않았는지, 20 m 이상 구간의 감지기 형식·감광율 확인</td></tr>
+<tr><td><b>유지관리</b></td><td>천장 높이가 바뀌는 리모델링(반자 철거 등)이나 용도 변경 때 감지기 종류 재검토. 높은 천장 감지기는 교체 때도 같은 종별·방식으로</td></tr></table>
+
+<h2>5. 적용 시점과 경과조치(연혁 대조)</h2>
+<table class="check"><tr><th style="width:16%">구분</th><th style="width:34%">판본(시행일)</th><th>2.4.1 본문·표 2.4.1</th></tr>
+<tr><td><b>현행</b></td><td>국립소방연구원공고 제2026-10호<br>(2026. 3. 1.)</td><td>—</td></tr>
+<tr><td>이전 NFTC</td><td>국립소방연구원공고 제2024-59호<br>(2024. 11. 25. 발령)</td><td>현행과 같음(본문 문구 같음, 표 2.4.1 내용 같음)</td></tr>
+<tr><td>NFTC 제정</td><td>소방청공고 제2022-224호<br>(2022. 12. 1.)</td><td>현행과 같음(본문 문구 같음, 표 2.4.1 내용 같음)</td></tr></table>
+<ul>
+<li><b>2026 개정 요약:</b> 현행 본문의 &lt;개정 2026. 3. 1.&gt; 표시는 2.4.2.6(전기자동차 충전구역 연기감지기·아날로그)과 2.4.3.2(지하주차장 보 구획 감지기)에 있고, 2.4.1·표 2.4.1에는 없음</li>
+<li><b>2.4.2.4·2.4.5.1:</b> 세 판본 문구 같음</li>
+<li><b>경과조치 1.5.1:</b> 시행 전 건축허가등 신청·신고 또는 착공신고 → 종전 NFSC 203</li>
+<li><b>경과조치 1.5.2:</b> 제정 기준이 관계인에게 유리하면 제정 기준 적용 가능</li>
+<li><b>확인하지 못함:</b> 종전 NFSC 203 표 문구, NFPC 203 제7조제1항 표 내용(이미지) 대조, 제2024-59호 연혁 목록의 시행일 표기(2022. 12. 1.로 표시됨)</li>
+</ul>
+<p class="note">대조: 2026. 12. 18. 국가법령정보센터 판본 본문(NFTC 203 연혁 3개 판본 본문·표 이미지, NFPC 203 현행 제7조).</p>
+
+<h2>자주 묻는 것</h2>
+<details><summary>천장 높이 10 m 창고에 정온식 스포트형 감지기를 달아도 되나요?</summary><p>표 2.4.1의 8 m 이상 15 m 미만 구간에는 차동식 분포형, 이온화식·광전식 1·2종, 연기복합형, 불꽃감지기만 있고 정온식은 없습니다. 비고 1처럼 그 높이로 별도 형식승인 받은 제품이 아니면 쓸 수 없습니다.</p></details>
+<details><summary>18 m 아트리움에 광전식 2종을 달면 되나요?</summary><p>15 m 이상 20 m 미만 구간은 이온화식·광전식 모두 "1종"만 표에 있고, 2.4.2.4에 따라 연기감지기를 설치해야 하는 장소입니다(교차회로방식 등 2.4.2 단서 장소 제외). 2종은 쓸 수 없습니다.</p></details>
+<details><summary>20 m가 넘으면 감지기를 안 달아도 되나요?</summary><p>2.4.5.1은 "설치하지 않을 수 있다"고 하면서 단서로 2.4.1 단서 감지기로서 부착 높이에 따라 적응성이 있는 장소는 제외합니다. 표 2.4.1상 20 m 이상에는 불꽃감지기와 광전식(분리형·공기흡입형) 아날로그방식이 있으므로, 이들 감지기가 적응성이 있는 장소는 설치 대상으로 보고 관할 소방서와 협의하는 것이 안전합니다(일반적 해석).</p></details>
+
+<h2>공식 원문 링크</h2>
+<p>· <a href="https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000275086&amp;chrClsCd=010202">자동화재탐지설비 및 시각경보장치의 화재안전기술기준(NFTC 203) 현행 — 국립소방연구원공고 제2026-10호, 2.4</a><br>
+· <a href="https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000250068&amp;chrClsCd=010202">NFTC 203 — 국립소방연구원공고 제2024-59호(대조용)</a><br>
+· <a href="https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000216261&amp;chrClsCd=010202">NFTC 203 제정판 — 소방청공고 제2022-224호(대조용)</a><br>
+· <a href="https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000269850&amp;chrClsCd=010202">자동화재탐지설비 및 시각경보장치의 화재안전성능기준(NFPC 203) 현행 — 소방청고시 제2025-26호, 제7조</a></p>
+<p class="note">2026. 12. 18. 국가법령정보센터 원문 기준으로 작성했습니다. 기준은 개정될 수 있으니 적용 시점의 원문을 확인하세요.</p>
+<div class="tags"><span>#자동화재탐지설비</span><span>#NFTC203</span><span>#감지기</span><span>#부착높이</span><span>#감지기선정</span><span>#불꽃감지기</span><span>#광전식분리형</span><span>#아날로그감지기</span><span>#소방설계</span><span>#소방감리</span></div></main><footer><div class="in">공식 원문(국가법령정보센터·소방청·국립소방연구원)을 기준으로 작성합니다. 적용 전 해당 시점의 원문을 확인하세요.</div></footer></body></html>
