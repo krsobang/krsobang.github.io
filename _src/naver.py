@@ -1,12 +1,17 @@
 """네이버 블로그 붙여넣기용 페이지 생성: posts/*.html의 본문을 인라인 스타일 HTML로 바꿔 naver/<slug>.html에 저장.
 네이버 에디터는 class·<style>을 지우므로 모든 서식을 style 속성으로 넣는다."""
-import os, html
+import os, html, json
 from bs4 import BeautifulSoup
 
 SITE = 'https://krsobang.github.io'
 RED = '#c00000'
 GRAY = '#5d6670'
 LINE = '#d9dde2'
+
+
+def _naver_links():
+    f = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'naver_links.json')
+    return json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {}
 
 
 def _abs(src, slug):
@@ -78,9 +83,19 @@ def convert(p):
         im['src'] = _abs(im['src'], p['slug'])
         im['style'] = 'max-width:100%'
         im.attrs.pop('loading', None)
+    # 2026-12-17 사용자 지시: 다른 해설 글 링크가 복사용 페이지(/naver/…)로 열리지 않게 —
+    # naver_links.json에 네이버 글 주소가 있으면 그 주소로, 없으면 링크를 빼고 글자만 남긴다
+    links = _naver_links()
     for a in soup.find_all('a'):
-        if a.get('href', '').startswith('../'):
-            a['href'] = SITE + '/' + a['href'][3:]
+        h = a.get('href', '')
+        if h.startswith('../assets/'):
+            a['href'] = SITE + '/' + h[3:]
+        elif not h.startswith(('http://', 'https://')) or h.startswith((SITE + '/posts/', SITE + '/naver/')):
+            url = links.get(h.split('#')[0].split('?')[0].rsplit('/', 1)[-1].removesuffix('.html'))
+            if url:
+                a['href'] = url
+            else:
+                a.unwrap()
     for el in soup.find_all(True):
         el.attrs.pop('class', None)
     out.append(str(soup))
