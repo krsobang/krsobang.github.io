@@ -104,6 +104,19 @@ meta 필드로 상단을 만든다(build.py가 자동 배치):
 - 렌더 PNG를 열어 헤드·이음쇠가 배관·보를 뚫거나 공중에 떠 있지 않은지 확인한다. 소화전함 등 벽 부착 장치는 벽면 좌표에 붙인다.
 - 시험 예시: `_src/fig3d/examples/detail.json`.
 
+### 소방기구 라이브러리 모델 사용 (2026-12-17 사용자 지시: "앞으로 소방기구 관련된 것은 3D BIM 소방기구 자료로")
+- 소방기구(헤드·감지기·유도등·소화전함·밸브·펌프·수신기·소화기 등)가 나오는 그림은 **사용자 PC 자료실 `소방기구_라이브러리\fire_lib.js`의 정밀 모델**로 그린다. `head_*`·`pump_set` 같은 기존 간이 장치는 라이브러리에 없는 것에만 쓴다.
+- **원본은 공개 저장소에 절대 올리지 않는다**(회사명·제조사 사진 포함). `_src/fig3d/fire_lib.js`는 .gitignore 처리돼 있으므로 매 실행마다 PC에서 가져온다(읽기만, PC 파일은 바꾸지 않음):
+  1. mcp__remote-devices__windows-mcp__PowerShell 로 실행(사진은 빼고 압축해서 글자로 받음 — 결과가 tool-results 파일로 저장됨):
+     `$p=Join-Path ([Environment]::GetFolderPath('Desktop')) '클로드\자료실\소방기구_라이브러리\fire_lib.js'; $t=[IO.File]::ReadAllText($p,[Text.Encoding]::UTF8); $t=[regex]::Replace($t,'data:image/jpeg;base64,[A-Za-z0-9+/=]+',''); $b=[Text.Encoding]::UTF8.GetBytes($t); $m=New-Object IO.MemoryStream; $g=New-Object IO.Compression.GZipStream($m,[IO.Compression.CompressionMode]::Compress); $g.Write($b,0,$b.Length); $g.Close(); 'LIB64:'+[Convert]::ToBase64String($m.ToArray())+':END'`
+  2. `python3 _src/fig3d/load_lib.py <저장된 결과 파일>` → `fire_lib.js` 생성.
+- 장면 spec: `{"type":"lib","key":"headUp","pos":[x,y,z],"ry":0,"sz":"100A","s":1}` (m 단위, `ry`=수평 회전 도, `rot`=라디안 3축). 기준점은 기구마다 천장면·벽면 가운데·바닥·몸체 가운데·접속점.
+- 주요 키: smoke heat heatF smokeA heatX flame btx brf / exit exitS exitL stair corr pass passC elight / fcp fcpR relay pbset bell pbtn lamp siren strobe gasrm relbox outlet ceilspk wallspk / headUp headDn headFl headSide headCon / av pv dv dry gate bfly check strainer flow relief flex wha angle40 / pbox ext ext20 extAuto ohyd fdc / pumpM pumpSP pumpE pumpJ chamber psw.
+- 라이브러리에 없는 기구는 `_src/fig3d/blog_models.js`에 같은 도구(Kit)로 만들어 넣는다(현재: genset 비상발전기, genEx 배기관·소음기, batt 축전지반, battCh 축전지반+충전기반). "대표 형상 예시"라고 그림 안내에 적는다.
+- 본문·그림에 라이브러리의 제조사명·모델명·제품 사진을 넣지 않는다. 배관·행거의 보 관통 금지, 상향식·하향식 규칙은 그대로 지킨다(lib 기구는 자동 겹침 검사 대상이 아니므로 렌더 PNG로 직접 확인).
+- PC에 연결되지 않으면 기존 장치로 초안만 만들고 공개는 7번 규칙을 따른다.
+- 예시: `_src/drafts/emgpower/`(common.py, fig1gen.py, poster/gen.py). 이미 올린 그림을 같은 이름으로 바꿀 때는 본문 주소 끝에 `?v=2`처럼 붙여 옛 그림이 남지 않게 한다.
+
 ### 요약 인포그래픽 — poster.py 사용법 (2026-11-16 사용자 지시: "그림을 구체적으로")
 - 모든 글(법개정·해설·지침)의 맨 위에 **요약 인포그래픽 1장**(`fig0.png`)을 넣는다: 진한 남색 배경, 큰 제목(흰 글씨 + 노란 강조어), 부제 한 줄, 근거 배지, 번호 붙은 패널 4~6개(각 패널에 3D 현장 장면 + 노란 숫자 박스), 하단 "비축척 3D 개념도 · 원문 확인값만".
 - 만드는 법: 패널별 장면 spec(`"style":"real"` — 콘크리트·바닥 질감, 그림자, 톤매핑; `window`·`smoke` 장치 사용 가능)과 `poster.json`을 쓰고 `python3 _src/fig3d/poster.py poster.json fig0.png`. 예시: `_src/drafts/anchor/poster/`(gen.py가 모든 json 생성).
