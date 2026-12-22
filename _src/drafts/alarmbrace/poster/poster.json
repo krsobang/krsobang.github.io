@@ -1,0 +1,76 @@
+{
+ "w": 1200,
+ "title": "알람밸브·버팀대",
+ "highlight": "고정장치",
+ "subtitle": "조문은 한 줄씩, 확인할 것은 연결 조문에 있습니다",
+ "badge": "소방시설의 내진설계 기준 제12조 · 제15조 · 소방청고시 제2026-1호(2026. 3. 1. 시행)",
+ "rows": [
+  {
+   "h": 400,
+   "panels": [
+    {
+     "n": 1,
+     "title": "유수검지장치",
+     "span": 6,
+     "scene": "p1.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "지진 발생 시",
+       "value": "기능 유지"
+      },
+      {
+       "label": "연결부위",
+       "value": "파손 X"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "분기배관 65 mm 이상",
+     "span": 6,
+     "scene": "p2.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "제7조제2항제3호",
+       "value": "지진분리이음"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": 400,
+   "panels": [
+    {
+     "n": 3,
+     "title": "버팀대 고정장치",
+     "span": 6,
+     "scene": "p3.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "작용 수평지진하중",
+       "value": "≤ 허용하중"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "버팀대 앵커볼트",
+     "span": 6,
+     "scene": "p4.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "최대허용하중 (제3조의2)",
+       "value": "설계하중 × 0.43"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "비축척 3D 개념도 · 주황색 = 지진분리이음, 노란색 = 버팀대 · 고정장치 모양·위치는 예시 · 조문·수치는 국가법령정보센터 원문(2026. 12. 22. 확인)만 · 생략: 배수·시험배관, 개폐밸브"
+}
