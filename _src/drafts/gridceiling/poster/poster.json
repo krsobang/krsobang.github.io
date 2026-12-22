@@ -1,0 +1,88 @@
+{
+ "w": 1200,
+ "title": "개방형 격자 천장",
+ "highlight": "헤드 위치",
+ "subtitle": "원칙은 격자 아래 추가 — 조건을 모두 갖추면 격자 위에만",
+ "badge": "소방청 업무처리 지침(2021. 3. 16.) · 지침정리집 스-2 · 대조: NFTC 103 2.7.1(국립소방연구원공고 제2026-35호)",
+ "rows": [
+  {
+   "h": 350,
+   "panels": [
+    {
+     "n": 1,
+     "title": "원칙",
+     "span": 6,
+     "scene": "p1.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "격자 천장 폭",
+       "value": "1.2 m 이상"
+      },
+      {
+       "label": "지침",
+       "value": "아래에 헤드 추가"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "예외 조건(모두)",
+     "span": 6,
+     "image": "p2.png",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "재료 두께",
+       "value": "< 구멍 최소 크기"
+      },
+      {
+       "label": "개구율",
+       "value": "70 % 이상"
+      },
+      {
+       "label": "구멍 최소 치수",
+       "value": "6.4 mm 이상"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": 350,
+   "panels": [
+    {
+     "n": 3,
+     "title": "격자 위만 둘 때",
+     "span": 6,
+     "scene": "p3.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "격자 상부 표면 ~ 헤드",
+       "value": "450 mm 이상"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "기준 반영",
+     "span": 6,
+     "scene": "p4.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "지침정리집(2024. 12.)",
+       "value": "미반영"
+      },
+      {
+       "label": "현행 NFTC 103",
+       "value": "격자 천장 문구 없음"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "비축척 3D 개념도 · 격자 간격·천장 높이는 예시, 헤드는 보이도록 확대 · 조문·수치는 지침정리집 원본과 국가법령정보센터 원문(2026. 12. 22. 확인)만 · 생략: 행거 일부, 조명·덕트, NFPA 13 배치간격별 이격거리"
+}
