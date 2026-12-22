@@ -1,0 +1,97 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>스프링클러 시험장치, 어디에 어떻게 두나요? — 연결 위치·25 mm·물받이 통(NFTC 103 2.5.12) | 소방 실무 기준 노트</title><meta name="description" content="NFTC 103 2.5.12 스프링클러 시험장치의 연결 위치(습식·부압식은 2차 측 배관, 건식은 가장 먼 가지배관 끝), 25 mm 이상 구경, 개폐밸브와 개방형헤드·오리피스, 물받이 통·배수관 기준을 원문으로 정리하고, 2026. 3. 1. 신설된 지하주차장 2.5.15(가장 먼 가지배관 끝, 1분 이내 방사)를 판본 대조로 보여 줍니다."><style>
+:root{--fg:#1f2328;--muted:#5d6670;--line:#e2e5e9;--accent:#1d4f7a;--red:#c00000;--bg:#fff;--soft:#f6f7f9}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--fg:#e6e8eb;--muted:#a3abb4;--line:#30363d;--accent:#7fb2e5;--bg:#16191d;--soft:#1e2227}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.75 "Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+a{color:var(--accent)}header.site{border-bottom:1px solid var(--line)}header.site .in,main,footer .in{max-width:780px;margin:0 auto;padding:0 16px}
+header.site .in{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;padding-top:14px;padding-bottom:10px}
+header.site .brand{font-weight:700;font-size:1.15em;color:var(--fg);text-decoration:none}nav a{color:var(--muted);text-decoration:none;font-size:.92em;margin-right:12px}nav a:hover{color:var(--accent)}
+main{padding-top:22px;padding-bottom:40px}h1{font-size:1.6em;line-height:1.35;margin:.2em 0 .3em}h2{font-size:1.15em;margin-top:1.8em;border-bottom:1px solid var(--line);padding-bottom:4px}
+.meta{color:var(--muted);font-size:.9em}.rule{border:3px solid var(--red);padding:14px 16px;margin:14px 0;border-radius:2px}.rule p{margin:.4em 0}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:.95em}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left}th{background:var(--soft)}
+img{max-width:100%;height:auto;background:#fff;border:1px solid var(--line)}figure{margin:16px 0}.note{font-size:.88em;color:var(--muted)}
+.ai{display:inline-block;font-size:.8em;border:1px solid var(--line);border-radius:3px;padding:1px 6px;color:var(--muted);margin-left:6px}
+ul.list{list-style:none;padding:0}ul.list li{padding:14px 0;border-bottom:1px solid var(--line)}ul.list a.t{font-weight:700;font-size:1.08em;text-decoration:none;color:var(--fg)}ul.list a.t:hover{color:var(--accent)}
+.hero{background:var(--soft);border-radius:12px;padding:18px 20px;margin:4px 0 16px}.hero h1{margin:.2em 0 .2em}
+.chip{display:inline-block;border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:1px 10px;font-size:.82em;margin:0 4px 6px 0;color:var(--muted)}
+.one{background:var(--bg);border-left:4px solid var(--red);border-radius:6px;padding:12px 14px;margin:12px 0 8px;font-size:1.08em}.why{margin:0}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 8px}@media(max-width:640px){.tiles{grid-template-columns:1fr}}
+.tile{border:1px solid var(--line);border-radius:8px;padding:12px 14px}.tile .k{font-size:.8em;color:var(--muted)}.tile .v{font-size:1.3em;font-weight:800;line-height:1.3}.tile .s{font-size:.82em;color:var(--muted)}
+.red{color:var(--red);font-weight:700}td.chg{background:rgba(192,0,0,.05)}
+.tl{display:flex;align-items:flex-start;margin:8px 0 4px}.st{flex:1;text-align:center;position:relative;font-size:.9em}
+.st:before{content:"";position:absolute;top:9px;left:0;right:0;height:3px;background:var(--line)}.st:first-child:before{left:50%}.st:last-child:before{right:50%}
+.dot{width:20px;height:20px;border-radius:50%;background:var(--bg);border:3px solid #6b7783;margin:0 auto 6px;position:relative}.st.now .dot{border-color:var(--red);background:var(--red)}
+details{border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:8px 0}summary{font-weight:700;cursor:pointer}
+
+.tags{margin-top:28px;padding-top:12px;border-top:1px solid var(--line)}.tags span{display:inline-block;font-size:.85em;color:var(--accent);background:var(--soft);border-radius:12px;padding:2px 10px;margin:3px 4px 3px 0}
+table.check td{vertical-align:top}
+.cat{font-size:.82em;color:var(--accent);margin-right:8px}footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85em}footer .in{padding-top:14px;padding-bottom:24px}
+</style></head><body>
+<header class="site"><div class="in"><a class="brand" href="../index.html">소방 실무 기준 노트</a><nav><a href="../category/law.html">소방 법개정</a><a href="../category/seismic.html">소방 내진개정</a><a href="../category/guide.html">소방시설 지침</a><a href="../category/edu.html">교육 및 해설서</a><a href="../category/qa.html">질의·해석사례</a><a href="../category/forms.html">각종서류</a></nav></div></header>
+<main><div class="hero"><span class="chip"><a href="../category/edu.html" style="color:inherit;text-decoration:none">교육 및 해설서</a></span><span class="chip">국립소방연구원공고 제2026-35호 (2026. 7. 1. 시행)</span><span class="chip">기준일 2026-12-23</span><h1>스프링클러 시험장치, 어디에 어떻게 두나요? — 연결 위치·25 mm·물받이 통(NFTC 103 2.5.12)</h1><div class="meta">스프링클러설비의 화재안전기술기준(NFTC 103) 2.5.12·2.5.15 / NFPC 103 제8조제12항·제15항</div><div class="one"><b>한 줄 요약</b> — 시험장치는 <b>습식·부압식</b>이면 <b>유수검지장치 2차 측 배관</b>에, <b>건식</b>이면 <b>가장 먼 가지배관의 끝</b>에 연결합니다. 배관은 <b>25 mm 이상</b>, 끝에 <b>개폐밸브 + 개방형헤드(또는 오리피스)</b>, 그 아래 <b>물받이 통·배수관</b>을 둡니다.</div><p class="why"><b>왜?</b> 시험장치는 헤드 1개가 열린 것처럼 물을 흘려 유수검지장치가 신호·경보를 내는지 확인하는 배관이라서, 어디에 연결하느냐에 따라 시험 결과의 의미가 달라집니다(일반적 해석).</p></div><div class="tiles"><div class="tile"><div class="k">연결 위치</div><div class="v"><span class="red">2차 측 / 가장 먼 끝</span></div><div class="s">습식·부압식 / 건식</div></div><div class="tile"><div class="k">구경</div><div class="v"><span class="red">25 mm 이상</span></div><div class="s">끝에 개폐밸브 + 개방형헤드·오리피스</div></div><div class="tile"><div class="k">건식 2,840 L 초과</div><div class="v"><span class="red">1분 이내 방사</span></div><div class="s">지하주차장 단서 방식(2.5.15)도 같음</div></div></div><figure><img loading="lazy" src="../assets/img/2026-12-23-sprinkler-test-connection/fig0.png" alt="스프링클러 시험장치 요약 인포그래픽: 습식·부압식은 유수검지장치 2차 측 배관에 연결, 배관 25 mm 이상과 끝의 개폐밸브·오리피스, 물받이 통과 배수관, 건식·지하주차장 단서 방식은 가장 먼 가지배관 끝에 연결하고 1분 이내 방사 4개 패널"><figcaption>한눈에 보기 — 비축척 3D 개념도, 조문·수치는 원문 확인값만</figcaption></figure>
+
+<h2>1. 공식 기준 원문 (NFTC 103, 현행)</h2>
+<div class="rule">
+<p>2.5.12 습식유수검지장치 또는 건식유수검지장치를 사용하는 스프링클러설비와 부압식스프링클러설비에는 동 장치를 시험할 수 있는 시험장치를 다음의 기준에 따라 설치해야 한다.<br>
+2.5.12.1 습식스프링클러설비 및 부압식스프링클러설비에 있어서는 <b>유수검지장치 2차 측 배관에 연결</b>하여 설치하고 건식스프링클러설비인 경우 <b>유수검지장치에서 가장 먼 거리에 위치한 가지배관의 끝으로부터 연결</b>하여 설치할 것. 이 경우 유수검지장치 2차 측 설비의 내용적이 <b>2,840 L를 초과</b>하는 건식스프링클러설비는 시험장치 개폐밸브를 완전 개방 후 <b>1분 이내</b>에 물이 방사되어야 한다.<br>
+2.5.12.2 시험장치 배관의 구경은 <b>25 ㎜ 이상</b>으로 하고, 그 끝에 <b>개폐밸브 및 개방형헤드 또는 스프링클러헤드와 동등한 방수성능을 가진 오리피스</b>를 설치할 것. 이 경우 개방형헤드는 반사판 및 프레임을 제거한 오리피스만으로 설치할 수 있다.<br>
+2.5.12.3 시험배관의 끝에는 <b>물받이 통 및 배수관</b>을 설치하여 시험 중 방사된 물이 바닥에 흘러내리지 않도록 할 것. 다만, 목욕실·화장실 또는 그 밖의 곳으로서 배수처리가 쉬운 장소에 시험배관을 설치한 경우에는 그렇지 않다.</p>
+</div>
+<div class="rule">
+<p>2.5.15 지하주차장의 스프링클러설비는 습식으로 해야 한다. 다만, 다음의 기준에 적합한 경우에는 화재감지기의 작동 여부와 관계 없이 스프링클러헤드의 작동에 따라서도 유수검지장치가 개방되는 방식으로도 할 수 있다.<br>
+2.5.15.1 시험장치는 <b>유수검지장치에서 가장 먼 거리에 위치한 가지배관의 끝</b>으로부터 연결하여 설치할 것<br>
+2.5.15.2 시험장치는 시험장치의 개폐밸브를 완전히 개방한 때부터 <b>1분 이내</b>에 물이 방사될 것</p>
+</div>
+<p class="note"><b>성능기준:</b> 「스프링클러설비의 화재안전성능기준(NFPC 103)」(소방청고시 제2025-25호, 2026. 3. 1. 시행) 제8조(배관)제12항은 "습식유수검지장치 또는 건식유수검지장치를 사용하는 스프링클러설비와 부압식스프링클러설비에는 유수검지장치를 시험할 수 있는 시험 장치를 설치해야 한다."로, 세부 수치는 두지 않습니다. 같은 조 제15항(지하주차장 습식, 단서)은 "&lt;신설 2025. 12. 24.&gt;"입니다.</p>
+<h3>원문 이미지</h3>
+<figure><img loading="lazy" src="../assets/img/2026-12-23-sprinkler-test-connection/src1.png" alt="NFTC 103 2.5.12(2.5.12.1~2.5.12.3), 2.5.15(2.5.15.1~2.5.15.2) 원문 문구를 옮긴 이미지"><figcaption>NFTC 103 2.5 배관(발췌) — 국가법령정보센터 게시 문구를 그대로 옮긴 이미지(화면 캡처 아님), 2026. 12. 23. 확인, 국립소방연구원공고 제2026-35호</figcaption></figure>
+
+<h2>2. 적용 조건</h2>
+<table class="check"><tr><th style="width:16%">조항</th><th>원문 요건</th><th style="width:36%">볼 것</th></tr>
+<tr><td>2.5.12 본문</td><td>습식·건식 유수검지장치를 쓰는 설비와 부압식 설비에 시험장치 설치</td><td>준비작동식·일제개방밸브 설비는 2.5.12 대상 문구에 없음 — 2.5.11(압력스위치로 작동 여부 확인 등)을 따로 봄</td></tr>
+<tr><td>2.5.12.1 전단</td><td>습식·부압식: 유수검지장치 2차 측 배관에 연결</td><td>원문은 "2차 측 배관"만 정하고 말단일 것을 요구하지 않음</td></tr>
+<tr><td>2.5.12.1 후단</td><td>건식: 유수검지장치에서 가장 먼 가지배관의 끝에서 연결, 2차 측 내용적 2,840 L 초과면 완전 개방 후 1분 이내 방사</td><td>"가장 먼"의 기준(배관 길이·수리적 거리)은 원문에 없음 — 설계도에 어느 가지배관인지 표기</td></tr>
+<tr><td>2.5.12.2</td><td>배관 25 ㎜ 이상, 끝에 개폐밸브 + 개방형헤드 또는 동등 방수성능 오리피스(개방형헤드는 반사판·프레임 제거 가능)</td><td>오리피스를 쓰면 "동등한 방수성능" 근거 자료</td></tr>
+<tr><td>2.5.12.3</td><td>시험배관 끝에 물받이 통·배수관(목욕실·화장실 등 배수처리 쉬운 곳은 제외)</td><td>배수관을 어디로 보내는지(수직배수배관 등)는 원문에 없음</td></tr>
+<tr><td>2.5.15</td><td>지하주차장은 습식. 단서 방식(감지기와 관계없이 헤드 작동으로도 유수검지장치 개방)은 가장 먼 가지배관 끝에 시험장치, 1분 이내 방사</td><td>2026. 3. 1. 신설(5절). 단서 방식은 내용적과 관계없이 1분 이내</td></tr></table>
+
+<h2>3. 그림으로 보기</h2>
+<figure><img loading="lazy" src="../assets/img/2026-12-23-sprinkler-test-connection/fig1.png" alt="입체 개념도: 습식 유수검지장치 위 2차 측 입상관에서 초록색 25 mm 시험장치 배관을 빼서 개폐밸브와 오리피스를 달고, 그 아래 물받이 통에서 배수관으로 수직배수배관에 연결"><figcaption>그림 1. 습식·부압식 — 유수검지장치 2차 측 배관에 연결한 예</figcaption></figure>
+<figure><img loading="lazy" src="../assets/img/2026-12-23-sprinkler-test-connection/fig2.png" alt="입체 개념도: 천장 아래 교차배관과 가지배관, 유수검지장치에서 가장 먼 가지배관의 끝에서 초록색 시험장치 배관을 내려 개폐밸브·오리피스·물받이 통을 설치, 개폐밸브 완전 개방 후 1분 이내 방사"><figcaption>그림 2. 건식(2,840 L 초과)·지하주차장 단서 방식 — 가장 먼 가지배관 끝에서 연결한 예</figcaption></figure>
+<p class="note">그림은 <b>비축척 개념도</b>입니다. 배관 위치·높이, 밸브와 물받이 통 모양, 헤드 수·간격은 설명용 예시이며 유수검지장치 배수밸브·압력스위치, 감지기, 조명은 생략했습니다. 25 mm 개폐밸브는 대표 형상 예시입니다. 설치 적합 판정용 도면이 아닙니다.</p>
+<p><b>판단 기준점 주의:</b> ① 습식은 "2차 측 배관에 연결"만 정해져 있어, 알람밸브실 안 2차 측 입상관에서 빼는 것도 원문 문구에 맞습니다(일반적 해석). ② 건식의 "1분 이내"는 내용적 2,840 L 초과일 때 붙는 조건이고, 2,840 L 이하라도 연결 위치(가장 먼 가지배관 끝)는 같습니다. ③ 2차 측 "내용적" 산정 방법은 NFTC 103 원문에서 찾지 못했습니다 — 설계 때 배관 길이·구경으로 계산한 근거를 남기세요(의견). ④ 지하주차장 단서 방식은 2.5.12 본문 대상(습식·건식·부압식)과 별개로 2.5.15.1·2.5.15.2에서 시험장치를 따로 정합니다.</p>
+
+<h2>4. 단계별 확인사항</h2>
+<table class="check"><tr><th style="width:22%">단계</th><th>확인할 것</th></tr>
+<tr><td><b>설계</b></td><td>설비 방식별로 시험장치 연결점 표기(습식·부압식 2차 측 / 건식·지하주차장 단서 방식 가장 먼 가지배관 끝) → 건식은 2차 측 내용적 계산서(2,840 L 초과 여부) → 배관 25 ㎜ 이상 → 끝 구성(개폐밸브 + 개방형헤드 또는 오리피스) → 물받이 통·배수관 경로, 화장실 등 배수처리 쉬운 곳이면 그 위치 표기</td></tr>
+<tr><td><b>시공</b></td><td>시험배관 구경, 개폐밸브 위치(조작할 수 있는 높이·장소), 오리피스 방수성능 근거 자료 확보, 물받이 통 아래 배수관 연결·누수. 천장 속 말단에서 내리는 경우 점검구·조작 공간 확보</td></tr>
+<tr><td><b>감리</b></td><td>설계도의 연결점과 실제 시공 위치 대조(특히 건식·지하주차장의 "가장 먼" 가지배관). 시운전 때 개폐밸브를 완전히 열어 방사까지 걸린 시간을 기록하고 1분 이내인지 확인(건식 2,840 L 초과, 지하주차장 단서 방식)</td></tr>
+<tr><td><b>유지관리</b></td><td>시험장치 개폐밸브는 평상시 닫힘 유지, 물받이 통·배수관 막힘 여부. 증축·배관 연장으로 가장 먼 가지배관이 바뀌면 시험장치 위치 재검토</td></tr></table>
+
+<h2>5. 적용 시점과 경과조치(연혁 대조)</h2>
+<table class="check"><tr><th style="width:16%">구분</th><th style="width:34%">판본(시행일)</th><th>2.5.12 · 2.5.15 문구</th></tr>
+<tr><td><b>현행</b></td><td>국립소방연구원공고 제2026-35호<br>(2026. 7. 1.)</td><td>—</td></tr>
+<tr><td>2026. 3. 개정</td><td>국립소방연구원공고 제2026-8호<br>(2026. 3. 1.)</td><td>현행과 같음 · 2.5.15(2.5.15.1·2.5.15.2) "&lt;신설 2026. 3. 1.&gt;"</td></tr>
+<tr><td>이전 NFTC</td><td>제2024-33호(2024. 7. 1.)·제2024-9호(2024. 4. 1.)·제2023-48호(2024. 1. 1.)</td><td>2.5.12 현행과 같음 · 2.5.15 없음</td></tr>
+<tr><td>NFTC 제정</td><td>소방청공고 제2022-210호<br>(2023. 2. 10.)</td><td>2.5.12 현행과 같음 · 2.5.15 없음</td></tr></table>
+<ul>
+<li><b>2026 개정 요약:</b> 개정이유 나목 "지하주차장의 스프링클러설비에 대한 기준을 마련함(2.5.15, 2.5.15.1, 2.5.15.2)"</li>
+<li><b>경과조치 1.5.1:</b> 시행 전 건축허가등 신청·신고 또는 착공신고 → 종전 기준</li>
+<li><b>경과조치 1.5.2:</b> 개정 기준이 관계인에게 유리하면 개정 기준 적용 가능</li>
+<li><b>확인하지 못함:</b> 종전 NFSC 103 문구, NFPC 103 제2025-25호 부칙 경과조치, 2차 측 내용적 산정 방법, 오리피스 "동등한 방수성능" 확인 방법</li>
+</ul>
+<p class="note">대조: 2026. 12. 23. 국가법령정보센터 판본 본문(NFTC 103 연혁 6개 판본, 제2026-8호 제·개정이유, NFPC 103 현행 제8조).</p>
+
+<h2>자주 묻는 것</h2>
+<details><summary>습식인데 시험장치를 꼭 배관 말단에 둬야 하나요?</summary><p>원문 2.5.12.1은 습식·부압식에 대해 "유수검지장치 2차 측 배관에 연결"만 정합니다. 말단 연결은 건식(2.5.12.1 후단)과 지하주차장 단서 방식(2.5.15.1)에 대한 문구입니다. 발주처 시방서에 말단 연결이 따로 있으면 그 계약 조건을 따르세요.</p></details>
+<details><summary>개방형헤드 대신 오리피스만 달아도 되나요?</summary><p>원문은 "개방형헤드 또는 스프링클러헤드와 동등한 방수성능을 가진 오리피스"를 허용하고, 개방형헤드는 반사판·프레임을 제거한 오리피스만으로 설치할 수 있다고 정합니다. 오리피스를 쓰면 동등한 방수성능을 보여 줄 자료를 준비하세요.</p></details>
+<details><summary>지하주차장을 준비작동식으로 하면 시험장치는 어떻게 되나요?</summary><p>2.5.15는 지하주차장을 습식으로 하도록 하고, 단서로 "화재감지기의 작동 여부와 관계 없이 스프링클러헤드의 작동에 따라서도 유수검지장치가 개방되는 방식"만 허용합니다. 이 방식이면 2.5.15.1·2.5.15.2에 따라 가장 먼 가지배관 끝에 시험장치를 두고 1분 이내 방사를 확인합니다. 2026. 3. 1. 전 착공신고 등 현장은 1.5.1 경과조치를 먼저 확인하세요.</p></details>
+
+<h2>공식 원문 링크</h2>
+<p>· <a href="https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000281674&amp;chrClsCd=010202">스프링클러설비의 화재안전기술기준(NFTC 103) 현행 — 국립소방연구원공고 제2026-35호, 2.5.12·2.5.15</a><br>
+· <a href="https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000275054&amp;chrClsCd=010202">NFTC 103 — 국립소방연구원공고 제2026-8호(2026. 3. 1., 2.5.15 신설)</a><br>
+· <a href="https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000243392&amp;chrClsCd=010202">NFTC 103 — 국립소방연구원공고 제2024-33호(대조용)</a><br>
+· <a href="https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000216246&amp;chrClsCd=010202">NFTC 103 제정판 — 소방청공고 제2022-210호(대조용)</a><br>
+· <a href="https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000270474&amp;chrClsCd=010202">스프링클러설비의 화재안전성능기준(NFPC 103) 현행 — 소방청고시 제2025-25호, 제8조</a></p>
+<p class="note">2026. 12. 23. 국가법령정보센터 원문 기준으로 작성했습니다. 기준은 개정될 수 있으니 적용 시점의 원문을 확인하세요.</p>
+<div class="tags"><span>#스프링클러설비</span><span>#NFTC103</span><span>#시험장치</span><span>#유수검지장치</span><span>#알람밸브</span><span>#건식스프링클러</span><span>#지하주차장</span><span>#소방시공</span><span>#소방감리</span></div></main><footer><div class="in">공식 원문(국가법령정보센터·소방청·국립소방연구원)을 기준으로 작성합니다. 적용 전 해당 시점의 원문을 확인하세요.</div></footer></body></html>
