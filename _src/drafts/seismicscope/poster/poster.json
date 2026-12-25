@@ -1,0 +1,72 @@
+{
+ "w": 1200,
+ "title": "내진 기준",
+ "highlight": "적용 범위",
+ "subtitle": "대상은 설비 3종, 성능시험·지중매설·배수배관 등은 제외",
+ "badge": "소방시설의 내진설계 기준 제2조 · 소방시설법 시행령 제8조 · 소방청고시 제2026-1호(2026. 3. 1. 시행)",
+ "rows": [
+  {
+   "h": 400,
+   "panels": [
+    {
+     "n": 1,
+     "title": "대상 설비",
+     "span": 6,
+     "scene": "p1.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "옥내소화전·스프링클러·물분무등",
+       "value": "설비 3종"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "제외 ① 성능시험배관",
+     "span": 6,
+     "scene": "p2.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "제2조제1항 단서",
+       "value": "제외"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": 400,
+   "panels": [
+    {
+     "n": 3,
+     "title": "제외 ② 배수배관",
+     "span": 6,
+     "scene": "p3.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "2021. 2. 19. 명시",
+       "value": "제외"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "제외 ③ 지중매설배관",
+     "span": 6,
+     "scene": "p4.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "제2조제1항 단서",
+       "value": "제외"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "비축척 3D 개념도 · 빨간색 = 적용 배관, 회색 = 제외 배관(예시) · 조문은 국가법령정보센터 원문(2026. 12. 25. 확인)만 · 생략: 수조, 순환배관, 물올림장치"
+}
