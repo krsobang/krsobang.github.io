@@ -542,6 +542,10 @@
   {
    "date": "2026-12-25",
    "slug": "seismic-scope-excluded-pipe"
+  },
+  {
+   "date": "2026-12-28",
+   "slug": "foam-water-supply-proportioner"
   }
  ],
  "rotation": {
