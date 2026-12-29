@@ -1,0 +1,84 @@
+{
+ "w": 1200,
+ "title": "UPS실도",
+ "highlight": "전기저장시설",
+ "subtitle": "20 kWh 초과 리튬·나트륨·레독스플로우 계열 — ESS 또는 UPS 시설",
+ "badge": "전기저장시설의 화재안전기술기준(NFTC 607) · 국립소방연구원공고 제2026-66호(2026. 12. 24. 시행) · NFPC 607 소방청고시 제2026-36호",
+ "rows": [
+  {
+   "h": 380,
+   "panels": [
+    {
+     "n": 1,
+     "title": "적용범위 — ESS 또는 UPS",
+     "span": 6,
+     "scene": "p1.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "1.1.1 (개정)",
+       "value": "20 kWh 초과"
+      },
+      {
+       "label": "1.7.1.6 (신설)",
+       "value": "UPS 정의"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "스프링클러 — 수치는 그대로",
+     "span": 6,
+     "scene": "p2.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "2.2.1.2",
+       "value": "12.2 L/min·㎡ × 30분"
+      },
+      {
+       "label": "230 ㎡ 이상이면",
+       "value": "230 ㎡"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": 380,
+   "panels": [
+    {
+     "n": 3,
+     "title": "감지기 종류",
+     "span": 6,
+     "scene": "p3.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "2.4.2.1 공기흡입형 또는",
+       "value": "아날로그식 연기감지기"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "방화구획 · 배출설비",
+     "span": 6,
+     "scene": "p4.json",
+     "callout_pos": "overlay",
+     "callouts": [
+      {
+       "label": "2.8.1 방화구획 대상",
+       "value": "전기저장시설 설치장소"
+      },
+      {
+       "label": "2.6.1.2",
+       "value": "18 ㎥/h · ㎡"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "비축척 3D 개념도 · 실 크기·기기 배치·헤드 수는 예시 · 조문·수치는 국가법령정보센터 원문(2026. 12. 30. 확인)만 · 생략: 비상전원·수동식기동장치·송수구·소화기, 옥외형(컨테이너) 설비"
+}

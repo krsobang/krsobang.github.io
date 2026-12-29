@@ -46,5 +46,8 @@ function cab(k,x0,W,H,D,open,title){const B0=100,t=24;k.box('dark',[x0,0,0],[x0+
 B.g03=k=>{cab(k,0,760,2000,620,true,'축 전 지 반');[-1,1].forEach(s=>[130,500].forEach(z=>cabA(k,s<0?0:760,z,s)));};
 B.g04=k=>{cab(k,0,760,2000,620,true,'축 전 지 반');cab(k,766,700,2000,620,false,'충 전 기 반');[-1,1].forEach(s=>[130,500].forEach(z=>cabA(k,s<0?0:1466,z,s)));};
 function cabA(k,x,z,s){const g=new Kit();anchorL(g,0,0,1,0);g.g.rotation.y=s*Math.PI/2;g.g.position.set(x,0,z);k.g.add(g.g);}
-[['g01','비상발전기'],['g02','발전기 배기관'],['g03','축전지반'],['g04','축전지반·충전기반']].forEach(([id,n])=>{BY[id]={id,n,md:'대표 형상',sizes:{std:{}},src:[0,''],g:'C',spec:[],est:'대표 형상'};});
-Object.assign(SPEC,{genset:{id:'g01',a:'port'},genEx:{id:'g02',a:'port'},batt:{id:'g03',a:'port'},battCh:{id:'g04',a:'port'}});
+/* 전기저장시설·UPS(2026-12-30): 배터리 랙(문 열림) · UPS 본체(문 닫힘) — 대표 형상 */
+B.g05=k=>{cab(k,0,760,2000,620,true,'배 터 리 랙');[-1,1].forEach(s=>[130,500].forEach(z=>cabA(k,s<0?0:760,z,s)));};
+B.g06=k=>{cab(k,0,900,2000,700,false,'U P S');[-1,1].forEach(s=>[130,560].forEach(z=>cabA(k,s<0?0:900,z,s)));};
+[['g01','비상발전기'],['g02','발전기 배기관'],['g03','축전지반'],['g04','축전지반·충전기반'],['g05','배터리 랙'],['g06','UPS 본체']].forEach(([id,n])=>{BY[id]={id,n,md:'대표 형상',sizes:{std:{}},src:[0,''],g:'C',spec:[],est:'대표 형상'};});
+Object.assign(SPEC,{genset:{id:'g01',a:'port'},genEx:{id:'g02',a:'port'},batt:{id:'g03',a:'port'},battCh:{id:'g04',a:'port'},bRack:{id:'g05',a:'port'},upsCab:{id:'g06',a:'port'}});
