@@ -834,7 +834,7 @@
   },
   "topic_pool_note": "2026-11-23: 무작위로 'NFTC 101 소화기 배치 거리와 능력단위'가 뽑혔으나 11-20 점검관리 매뉴얼 소화기구 글(NFTC 101 2.1.1.4 등 인용)과 겹쳐 다시 뽑음(풀에는 유지). 2026-12-03: 내진설비 풀 마지막 주제(흔들림 방지 버팀대) 게시로 내진설비 풀이 비었음 — 다음 내진설비 차례 전에 새 주제 보충 필요(원문 목차에서 posted와 겹치지 않는 조문으로 선정하거나 사용자 확인). 2026-12-09: 내진설비 풀 보충 — 현행 고시(제2026-1호) 조문 목록에서 posted와 겹치지 않는 제16조(소화전함)·제17조(비상전원)·제18조(가스계·분말)·제15조·제12조로 4주제 구성, 무작위로 제16조 선정·게시 후 나머지 3개 풀에 남김. 2026-12-10: 소방설비 풀에서 무작위(NFTC 101 소화기는 11-20 글과 겹쳐 후보에서 뺌)로 'NFTC 501 제연설비 제연구역 구획' 선정·게시 후 풀에서 뺌. 2026-12-14: 내진설비 풀에서 무작위로 제18조(가스계·분말) 선정·게시 후 풀에서 뺌(남은 2주제: 제17조, 제15조·제12조). 2026-12-15: 소방설비 풀에서 무작위(NFTC 101 소화기는 후보 제외)로 'NFTC 103 헤드 수평거리와 배치 기준' 선정·게시 후 풀에서 뺌. 2026-12-17: 내진설비 풀에서 무작위로 제17조(비상전원) 선정·게시 후 풀에서 뺌(남은 1주제: 제15조·제12조 — 그다음 내진설비 차례 전에 보충 필요). 2026-12-18: 소방설비 풀에서 무작위(NFTC 101 소화기는 후보 제외)로 'NFTC 203 감지기 설치 높이별 종류 선정' 선정·게시 후 풀에서 뺌(남은 소방설비 4주제: NFTC 101 소화기·105 수원·103 시험장치·502 방수구). 2026-12-22: 내진설비 마지막 주제(제15조·제12조) 게시로 풀이 비어, 현행 고시 조문 중 posted와 겹치지 않는 3주제로 보충(사용자 확인 전, 쓸 때 원문으로 범위 재확인). 2026-12-23: 소방설비 풀에서 무작위(NFTC 101 소화기는 후보 제외)로 'NFTC 103 시험장치 설치 기준' 선정·게시 후 풀에서 뺌(남은 소방설비 3주제: NFTC 101 소화기·105 수원·502 방수구). 2026-12-25: 내진설비 풀에서 무작위로 '적용 대상과 제외 배관(제2조·시행령 제8조)' 선정·게시 후 풀에서 뺌(남은 내진설비 2주제: 수평지진하중 계산, 기존 건축물 특례·부칙). 2026-12-28: 소방설비 풀에서 무작위(NFTC 101 소화기는 후보 제외)로 'NFTC 105 포소화설비 수원·혼합장치' 선정·게시 후 풀에서 뺌(남은 소방설비 2주제: NFTC 101 소화기·502 방수구 — 101은 계속 후보 제외라 다음 소방설비 차례 전에 보충 필요).",
   "naver_repost": {
-    "note": "2026-12-30 사용자 지시: 새 아이디 bkm1019로 옛 글 재게시. 오래된 순 임시저장(발행은 사용자). skip은 사용자 답 대기.",
+    "note": "2026-12-30 사용자 지시: 새 아이디 bkm1019로 옛 글 재게시. 오래된 순 임시저장(발행은 사용자). skip은 사용자 답 대기. 2026-12-30 사용자 답: 성능위주설계·소화기 2편은 다시 올리지 않음(skip). 나머지는 전부 다시 올림. 2026-12-30 11:17: 나머지 36편 임시저장 완료(오래된 순). 사용자가 저장되는 대로 직접 발행 중.",
     "account": "bkm1019",
     "order": [
       {
@@ -1033,8 +1033,158 @@
         "category": "소방 법개정"
       }
     ],
-    "done": [],
-    "skip_pending": [
+    "done": [
+      {
+        "slug": "ess-ups-fire-standard",
+        "how": "사용자가 직접 발행",
+        "url": "https://blog.naver.com/bkm1019/224536383304"
+      },
+      {
+        "slug": "sprinkler-fdc-sign",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "sprinkler-head-near-beam",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "seismic-branch-restraint",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "hydrant-cabinet-lamp",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "seismic-pump-stopper",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "sprinkler-head-exclusion",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "seismic-anchor-bolt",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "detector-exclusion",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "seismic-control-panel",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "alarm-callpoint-location",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "seismic-pipe-penetration",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "highrise-water-reliability",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "foam-head-layout",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "seismic-separation-joint",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "seismic-tank-guideline",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "sprinkler-zone-alarm-valve",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "gaseous-hazmat-exemption",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "seismic-sway-brace",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "underground-guideline",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "hydrant-outlet-location",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "construction-civil-guideline",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "seismic-hydrant-cabinet",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "smoke-zone-partition",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "gaseous-design-program-guideline",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "seismic-gas-cylinder",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "sprinkler-head-spacing",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "performance-test-form-guideline",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "seismic-emergency-power",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "detector-mounting-height",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "open-grid-ceiling-guideline",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "seismic-alarm-valve-brace-anchor",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "sprinkler-test-connection",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "completion-inspection-guideline",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "seismic-scope-excluded-pipe",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "foam-water-supply-proportioner",
+        "how": "2026-12-30 임시저장"
+      },
+      {
+        "slug": "elderly-facility-evac-guideline",
+        "how": "2026-12-30 임시저장"
+      }
+    ],
+    "skip": [
       "pbd-semiconductor-guideline",
       "extinguisher-inspection-manual"
     ]
