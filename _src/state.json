@@ -832,5 +832,211 @@
       "성능위주설계(PBD) 관련 가이드라인·지침 (2026-11-17 사용자 지시)"
     ]
   },
-  "topic_pool_note": "2026-11-23: 무작위로 'NFTC 101 소화기 배치 거리와 능력단위'가 뽑혔으나 11-20 점검관리 매뉴얼 소화기구 글(NFTC 101 2.1.1.4 등 인용)과 겹쳐 다시 뽑음(풀에는 유지). 2026-12-03: 내진설비 풀 마지막 주제(흔들림 방지 버팀대) 게시로 내진설비 풀이 비었음 — 다음 내진설비 차례 전에 새 주제 보충 필요(원문 목차에서 posted와 겹치지 않는 조문으로 선정하거나 사용자 확인). 2026-12-09: 내진설비 풀 보충 — 현행 고시(제2026-1호) 조문 목록에서 posted와 겹치지 않는 제16조(소화전함)·제17조(비상전원)·제18조(가스계·분말)·제15조·제12조로 4주제 구성, 무작위로 제16조 선정·게시 후 나머지 3개 풀에 남김. 2026-12-10: 소방설비 풀에서 무작위(NFTC 101 소화기는 11-20 글과 겹쳐 후보에서 뺌)로 'NFTC 501 제연설비 제연구역 구획' 선정·게시 후 풀에서 뺌. 2026-12-14: 내진설비 풀에서 무작위로 제18조(가스계·분말) 선정·게시 후 풀에서 뺌(남은 2주제: 제17조, 제15조·제12조). 2026-12-15: 소방설비 풀에서 무작위(NFTC 101 소화기는 후보 제외)로 'NFTC 103 헤드 수평거리와 배치 기준' 선정·게시 후 풀에서 뺌. 2026-12-17: 내진설비 풀에서 무작위로 제17조(비상전원) 선정·게시 후 풀에서 뺌(남은 1주제: 제15조·제12조 — 그다음 내진설비 차례 전에 보충 필요). 2026-12-18: 소방설비 풀에서 무작위(NFTC 101 소화기는 후보 제외)로 'NFTC 203 감지기 설치 높이별 종류 선정' 선정·게시 후 풀에서 뺌(남은 소방설비 4주제: NFTC 101 소화기·105 수원·103 시험장치·502 방수구). 2026-12-22: 내진설비 마지막 주제(제15조·제12조) 게시로 풀이 비어, 현행 고시 조문 중 posted와 겹치지 않는 3주제로 보충(사용자 확인 전, 쓸 때 원문으로 범위 재확인). 2026-12-23: 소방설비 풀에서 무작위(NFTC 101 소화기는 후보 제외)로 'NFTC 103 시험장치 설치 기준' 선정·게시 후 풀에서 뺌(남은 소방설비 3주제: NFTC 101 소화기·105 수원·502 방수구). 2026-12-25: 내진설비 풀에서 무작위로 '적용 대상과 제외 배관(제2조·시행령 제8조)' 선정·게시 후 풀에서 뺌(남은 내진설비 2주제: 수평지진하중 계산, 기존 건축물 특례·부칙). 2026-12-28: 소방설비 풀에서 무작위(NFTC 101 소화기는 후보 제외)로 'NFTC 105 포소화설비 수원·혼합장치' 선정·게시 후 풀에서 뺌(남은 소방설비 2주제: NFTC 101 소화기·502 방수구 — 101은 계속 후보 제외라 다음 소방설비 차례 전에 보충 필요)."
+  "topic_pool_note": "2026-11-23: 무작위로 'NFTC 101 소화기 배치 거리와 능력단위'가 뽑혔으나 11-20 점검관리 매뉴얼 소화기구 글(NFTC 101 2.1.1.4 등 인용)과 겹쳐 다시 뽑음(풀에는 유지). 2026-12-03: 내진설비 풀 마지막 주제(흔들림 방지 버팀대) 게시로 내진설비 풀이 비었음 — 다음 내진설비 차례 전에 새 주제 보충 필요(원문 목차에서 posted와 겹치지 않는 조문으로 선정하거나 사용자 확인). 2026-12-09: 내진설비 풀 보충 — 현행 고시(제2026-1호) 조문 목록에서 posted와 겹치지 않는 제16조(소화전함)·제17조(비상전원)·제18조(가스계·분말)·제15조·제12조로 4주제 구성, 무작위로 제16조 선정·게시 후 나머지 3개 풀에 남김. 2026-12-10: 소방설비 풀에서 무작위(NFTC 101 소화기는 11-20 글과 겹쳐 후보에서 뺌)로 'NFTC 501 제연설비 제연구역 구획' 선정·게시 후 풀에서 뺌. 2026-12-14: 내진설비 풀에서 무작위로 제18조(가스계·분말) 선정·게시 후 풀에서 뺌(남은 2주제: 제17조, 제15조·제12조). 2026-12-15: 소방설비 풀에서 무작위(NFTC 101 소화기는 후보 제외)로 'NFTC 103 헤드 수평거리와 배치 기준' 선정·게시 후 풀에서 뺌. 2026-12-17: 내진설비 풀에서 무작위로 제17조(비상전원) 선정·게시 후 풀에서 뺌(남은 1주제: 제15조·제12조 — 그다음 내진설비 차례 전에 보충 필요). 2026-12-18: 소방설비 풀에서 무작위(NFTC 101 소화기는 후보 제외)로 'NFTC 203 감지기 설치 높이별 종류 선정' 선정·게시 후 풀에서 뺌(남은 소방설비 4주제: NFTC 101 소화기·105 수원·103 시험장치·502 방수구). 2026-12-22: 내진설비 마지막 주제(제15조·제12조) 게시로 풀이 비어, 현행 고시 조문 중 posted와 겹치지 않는 3주제로 보충(사용자 확인 전, 쓸 때 원문으로 범위 재확인). 2026-12-23: 소방설비 풀에서 무작위(NFTC 101 소화기는 후보 제외)로 'NFTC 103 시험장치 설치 기준' 선정·게시 후 풀에서 뺌(남은 소방설비 3주제: NFTC 101 소화기·105 수원·502 방수구). 2026-12-25: 내진설비 풀에서 무작위로 '적용 대상과 제외 배관(제2조·시행령 제8조)' 선정·게시 후 풀에서 뺌(남은 내진설비 2주제: 수평지진하중 계산, 기존 건축물 특례·부칙). 2026-12-28: 소방설비 풀에서 무작위(NFTC 101 소화기는 후보 제외)로 'NFTC 105 포소화설비 수원·혼합장치' 선정·게시 후 풀에서 뺌(남은 소방설비 2주제: NFTC 101 소화기·502 방수구 — 101은 계속 후보 제외라 다음 소방설비 차례 전에 보충 필요).",
+  "naver_repost": {
+    "note": "2026-12-30 사용자 지시: 새 아이디 bkm1019로 옛 글 재게시. 오래된 순 임시저장(발행은 사용자). skip은 사용자 답 대기.",
+    "account": "bkm1019",
+    "order": [
+      {
+        "date": "2026-11-09",
+        "slug": "sprinkler-fdc-sign",
+        "category": "소방 법개정"
+      },
+      {
+        "date": "2026-11-09",
+        "slug": "sprinkler-head-near-beam",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-11-10",
+        "slug": "seismic-branch-restraint",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-11-11",
+        "slug": "hydrant-cabinet-lamp",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-11-12",
+        "slug": "seismic-pump-stopper",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-11-13",
+        "slug": "sprinkler-head-exclusion",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-11-16",
+        "slug": "seismic-anchor-bolt",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-11-17",
+        "slug": "pbd-semiconductor-guideline",
+        "category": "소방시설 지침"
+      },
+      {
+        "date": "2026-11-18",
+        "slug": "detector-exclusion",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-11-19",
+        "slug": "seismic-control-panel",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-11-20",
+        "slug": "extinguisher-inspection-manual",
+        "category": "소방시설 지침"
+      },
+      {
+        "date": "2026-11-23",
+        "slug": "alarm-callpoint-location",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-11-24",
+        "slug": "seismic-pipe-penetration",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-11-25",
+        "slug": "highrise-water-reliability",
+        "category": "소방시설 지침"
+      },
+      {
+        "date": "2026-11-26",
+        "slug": "foam-head-layout",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-11-27",
+        "slug": "seismic-separation-joint",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-11-30",
+        "slug": "seismic-tank-guideline",
+        "category": "소방시설 지침"
+      },
+      {
+        "date": "2026-12-01",
+        "slug": "sprinkler-zone-alarm-valve",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-12-02",
+        "slug": "gaseous-hazmat-exemption",
+        "category": "소방시설 지침"
+      },
+      {
+        "date": "2026-12-03",
+        "slug": "seismic-sway-brace",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-12-04",
+        "slug": "underground-guideline",
+        "category": "소방시설 지침"
+      },
+      {
+        "date": "2026-12-07",
+        "slug": "hydrant-outlet-location",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-12-08",
+        "slug": "construction-civil-guideline",
+        "category": "소방시설 지침"
+      },
+      {
+        "date": "2026-12-09",
+        "slug": "seismic-hydrant-cabinet",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-12-10",
+        "slug": "smoke-zone-partition",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-12-11",
+        "slug": "gaseous-design-program-guideline",
+        "category": "소방시설 지침"
+      },
+      {
+        "date": "2026-12-14",
+        "slug": "seismic-gas-cylinder",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-12-15",
+        "slug": "sprinkler-head-spacing",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-12-16",
+        "slug": "performance-test-form-guideline",
+        "category": "소방시설 지침"
+      },
+      {
+        "date": "2026-12-17",
+        "slug": "seismic-emergency-power",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-12-18",
+        "slug": "detector-mounting-height",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-12-22",
+        "slug": "open-grid-ceiling-guideline",
+        "category": "소방시설 지침"
+      },
+      {
+        "date": "2026-12-22",
+        "slug": "seismic-alarm-valve-brace-anchor",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-12-23",
+        "slug": "sprinkler-test-connection",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-12-24",
+        "slug": "completion-inspection-guideline",
+        "category": "소방시설 지침"
+      },
+      {
+        "date": "2026-12-25",
+        "slug": "seismic-scope-excluded-pipe",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-12-28",
+        "slug": "foam-water-supply-proportioner",
+        "category": "교육 및 해설서"
+      },
+      {
+        "date": "2026-12-29",
+        "slug": "elderly-facility-evac-guideline",
+        "category": "소방시설 지침"
+      },
+      {
+        "date": "2026-12-30",
+        "slug": "ess-ups-fire-standard",
+        "category": "소방 법개정"
+      }
+    ],
+    "done": [],
+    "skip_pending": [
+      "pbd-semiconductor-guideline",
+      "extinguisher-inspection-manual"
+    ]
+  }
 }
