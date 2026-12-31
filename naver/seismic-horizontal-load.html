@@ -1,0 +1,128 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>네이버 복사용 — 소화배관 수평지진하중 Fpw, 어떻게 구하나요? — Cp × Wp와 별표 1 지진계수</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<style>body{margin:0;background:#eef0f3;font:16px/1.7 "Malgun Gothic","Noto Sans KR",sans-serif;color:#1f2328}
+.bar{position:sticky;top:0;background:#1f2328;color:#fff;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;z-index:2}
+.bar b{margin-right:auto}button{font:inherit;border:0;border-radius:6px;padding:9px 16px;cursor:pointer;font-weight:bold}
+#go{background:#03c75a;color:#fff;font-size:17px;min-width:210px}#zip{background:#fff;color:#1f2328}.sm{background:#3a424b;color:#fff;padding:6px 10px;font-size:13px;font-weight:normal}
+.msg{width:100%;font-size:14px;color:#b9f6ca;min-height:20px}
+.box{max-width:760px;margin:16px auto;background:#fff;padding:22px 26px;border:1px solid #cfd4da}
+.how{max-width:760px;margin:12px auto 0;padding:0 16px;font-size:14px;color:#5d6670}.how ol{margin:4px 0;padding-left:1.3em}</style></head><body>
+<div class="bar"><b>네이버 복사용</b>
+<button id="go" onclick="step()">① 제목 복사</button>
+<button id="zip" onclick="zipAll()">그림 모두 받기 (ZIP)</button>
+<button class="sm" onclick="cp('t')">제목만</button><button class="sm" onclick="cp('c')">본문만</button>
+<div class="msg" id="m">초록 버튼을 누르면 제목이 복사됩니다.</div></div>
+<div class="how"><ol><li>네이버 글쓰기를 열고 <b>초록 버튼</b> → 제목 칸에 <b>Ctrl+V</b></li>
+<li>초록 버튼을 <b>한 번 더</b> → 본문에 <b>Ctrl+V</b></li>
+<li>그림이 빠졌으면 <b>그림 모두 받기</b> → 압축을 풀어 네이버 사진 올리기</li>
+<li>카테고리 「교육 및 해설서」 선택 → 발행</li></ol></div>
+<div class="box"><div id="t" style="font-size:24px;font-weight:bold">소화배관 수평지진하중 Fpw, 어떻게 구하나요? — Cp × Wp와 별표 1 지진계수</div></div>
+<div class="box" id="c"><p style="color:#5d6670;font-size:13px">교육 및 해설서 · 소방청고시 제2026-1호 (2026. 3. 1. 시행) · 기준일 2027-01-01</p>
+<p style="color:#5d6670">소방시설의 내진설계 기준 제3조제4호·제10호 · 제3조의2제2항 · 제6조제2항·제4항 · 제10조 · 별표 1·별표 3</p>
+<table style="border-collapse:collapse;width:100%"><tr><td style="border:none;border-left:4px solid #c00000;background:#f6f7f9;padding:12px 14px;font-size:17px"><b>한 줄 요약</b> — 소화배관의 수평지진하중은 <b>허용응력설계법</b>으로 구하고, <b>Fpw = Cp × Wp</b>(Cp는 <b>별표 1</b>, Wp는 <b>충수 배관 무게 × 1.15</b>) 또는 KDS 비구조요소 설계지진력 × 0.7 중 하나를 씁니다(제3조의2제2항제3호). 이 값을 <b>횡방향·종방향 각각</b> 적용합니다(제6조제2항제3호).</td></tr></table>
+<p><b>왜?</b> 버팀대 간격·수량, 앵커볼트, 행가 150 mm 생략 여부가 모두 Fpw와 Cp에서 갈립니다. 계산 근거가 없으면 내진 설계도서 검토와 완공검사에서 다시 계산을 요구받습니다(일반적 해석).</p>
+<table style="border-collapse:collapse;width:100%"><tr><td style="border:1px solid #d9dde2;padding:10px 12px;vertical-align:top;width:33%"><span style="color:#5d6670;font-size:13px">지진계수 Cp</span><br><b style="font-size:20px">0.35 ~ 0.51</b><br><span style="color:#5d6670;font-size:13px">별표 1, Ss 0.33 이하 ~ 1.00</span></td><td style="border:1px solid #d9dde2;padding:10px 12px;vertical-align:top;width:33%"><span style="color:#5d6670;font-size:13px">가동중량 Wp</span><br><b style="font-size:20px"><span style="color:#c00000;font-weight:bold">× 1.15</span></b><br><span style="color:#5d6670;font-size:13px">용수가 충전된 배관 무게</span></td><td style="border:1px solid #d9dde2;padding:10px 12px;vertical-align:top;width:33%"><span style="color:#5d6670;font-size:13px">영향구역</span><br><b style="font-size:20px">12 m · 24 m</b><br><span style="color:#5d6670;font-size:13px">횡방향(좌우 6 m) · 종방향(좌우 12 m)</span></td></tr></table>
+<figure><img alt="요약 인포그래픽: 1 가동중량 Wp 충수 배관 무게의 1.15배, 2 지진계수 Cp 별표 1 0.35~0.51, 3 횡방향 버팀대 영향구역 좌우 6 m 포함 12 m, 4 종방향 버팀대 영향구역 좌우 12 m 포함 24 m 가지배관 제외" src="https://krsobang.github.io/assets/img/2027-01-01-seismic-horizontal-load/fig0.png" style="max-width:100%"/><figcaption>한눈에 보기 — 비축척 3D 개념도, 조문·수치는 원문 확인값만</figcaption></figure>
+<p style="font-size:19px;font-weight:bold;color:#1f3150">1. 공식 기준 원문</p>
+<div style="border:3px solid #c00000;padding:12px 14px;margin:12px 0">
+<p><b>제3조의2(공통 적용사항)</b> ② 지진하중은 다음 각 호의 기준에 따라 계산한다.</p>
+<p>1. 소방시설의 지진하중은 "건축물 내진설계기준" 중 비구조요소의 설계지진력 산정방법을 따른다.<br/>
+2. 허용응력설계법을 적용하는 경우에는 제1호의 산정방법 중 허용응력설계법 외의 방법으로 산정된 설계지진력에 0.7을 곱한 값을 지진하중으로 적용한다.<br/>
+3. 지진에 의한 소화배관의 수평지진하중(Fpw) 산정은 허용응력설계법으로 하며 다음 각호 중 어느 하나를 적용한다.<br/>
+ 가. <span style="color:#c00000;font-weight:bold">Fpw = Cp × Wp</span> (Fpw : 수평지진하중, Wp : 가동중량, Cp : 소화배관의 지진계수(별표 1에 따라 선정한다.))<br/>
+ 나. 제1호에 따른 산정방법 중 허용응력설계법 외의 방법으로 산정된 설계지진력에 0.7을 곱한 값을 수평지진하중(Fpw)으로 적용한다.<br/>
+4. 지진에 의한 배관의 수평설계지진력이 0.5Wp을 초과하고, 흔들림 방지 버팀대의 각도가 수직으로부터 45도 미만인 경우 또는 수평설계지진력이 1.0Wp를 초과하고 흔들림 방지 버팀대의 각도가 수직으로부터 60도 미만인 경우 흔들림 방지 버팀대는 수평설계지진력에 의한 유효수직반력을 견디도록 설치해야한다.</p>
+<p><b>제6조(배관)</b> ② 배관의 수평지진하중은 다음 각 호의 기준에 따라 계산하여야 한다. 1. 흔들림 방지 버팀대의 수평지진하중 산정 시 배관의 중량은 가동중량(Wp)으로 산정한다. 2. 흔들림 방지 버팀대에 작용하는 수평지진하중은 제3조의2제2항제3호에 따라 산정한다. 3. <span style="color:#c00000;font-weight:bold">수평지진하중(Fpw)은 배관의 횡방향과 종방향에 각각 적용되어야 한다.</span></p>
+<p><b>제3조제10호가목</b> 배관의 작동상태를 고려한 무게란 배관 및 기타 부속품의 무게를 포함하기 위한 중량으로 <span style="color:#c00000;font-weight:bold">용수가 충전된 배관 무게의 1.15배</span>를 적용한다.</p>
+</div>
+<h3>원문 화면</h3>
+<figure><img alt="소방시설의 내진설계 기준 제3조제4호·제10호, 제3조의2제2항, 제6조제2항·제4항 원문 문구를 옮긴 이미지" src="https://krsobang.github.io/assets/img/2027-01-01-seismic-horizontal-load/src2.png" style="max-width:100%"/><figcaption>내진설계 기준 제3조제4호·제10호, 제3조의2제2항, 제6조제2항·제4항(소방청고시 제2026-1호) — 국가법령정보센터 게시 문구를 그대로 옮긴 이미지(화면 캡처 아님), 2027. 1. 1. 확인</figcaption></figure>
+<figure><img alt="별표 1 단주기 응답지수별 소화배관의 지진계수 원본 표: Ss 0.33 이하 0.35, 0.40 0.38, 0.50 0.40, 0.60 0.42, 0.70 0.42, 0.80 0.44, 0.90 0.48, 0.95 0.50, 1.00 0.51" src="https://krsobang.github.io/assets/img/2027-01-01-seismic-horizontal-load/src1.png" style="max-width:100%"/><figcaption>별표 1 단주기 응답지수별 소화배관의 지진계수 — 국가법령정보센터 첨부 PDF 원본 쪽 이미지(소방청고시 제2026-1호), 2027. 1. 1. 내려받음</figcaption></figure>
+<p style="font-size:19px;font-weight:bold;color:#1f3150">2. 적용 조건</p>
+<h3>① 계산 방법은 둘 중 하나 — 모두 허용응력설계법</h3>
+<table style="border-collapse:collapse;width:100%"><tr><th style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left;background:#f4f6f8;font-weight:bold;width:22%">방법</th><th style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left;background:#f4f6f8;font-weight:bold">원문 요지</th></tr>
+<tr><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left"><b>가목</b> Cp × Wp</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">별표 1에서 Cp를 골라 가동중량에 곱함. 소화배관 전용 간편식</td></tr>
+<tr><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left"><b>나목</b> KDS × 0.7</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">「건축물 내진설계기준(KDS 41 17 00)」 비구조요소 설계지진력(허용응력설계법 외의 방법으로 산정)에 0.7을 곱함</td></tr></table>
+<p style="color:#5d6670;font-size:13px">어느 방법을 쓸지는 원문이 "어느 하나를 적용"으로 열어 두었습니다. 설계도서에 적용한 방법과 근거(Ss, Cp 또는 KDS 산정식)를 함께 적어 두는 것이 검토 대응에 좋습니다(일반적 해석).</p>
+<h3>② Cp는 단주기 응답지수 Ss로 고릅니다</h3>
+<p>Ss는 "유효수평지반가속도 S를 2.5배한 값"이고(제3조제19호), S는 KDS 41 17 00의 지진구역계수(Z)에 2400년 재현주기 위험도계수(I) <b>2.0</b>을 곱한 값입니다(제3조제18호). 중요도계수(Ip)는 <b>1.5</b>로 합니다(제3조의2제1항). 별표 1의 값은 다음과 같습니다.</p>
+<table style="border-collapse:collapse;width:100%"><tr><th style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left;background:#f4f6f8;font-weight:bold">Ss</th><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">0.33 이하</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">0.40</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">0.50</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">0.60</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">0.70</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">0.80</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">0.90</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">0.95</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">1.00</td></tr>
+<tr><th style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left;background:#f4f6f8;font-weight:bold">Cp</th><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">0.35</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">0.38</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">0.40</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">0.42</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">0.42</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">0.44</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">0.48</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">0.50</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">0.51</td></tr></table>
+<p>비고 1: "표의 값을 기준으로 SS의 사이값은 직선보간법 이용하여 적용할 수 있다." 지진구역계수 Z의 수치는 KDS 41 17 00 원문에서 확인하세요(이 글에는 옮기지 않았습니다).</p>
+<p style="color:#5d6670;font-size:13px">Ss가 1.00을 넘는 경우의 Cp는 별표 1에 없습니다. 이때는 나목(KDS × 0.7)으로 산정하는 것으로 읽힙니다(조문 구조상 해석) — 관할 소방서 확인 권장.</p>
+<h3>③ Wp는 영향구역 안 배관을 더해서</h3>
+<table style="border-collapse:collapse;width:100%"><tr><th style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left;background:#f4f6f8;font-weight:bold;width:24%">버팀대</th><th style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left;background:#f4f6f8;font-weight:bold">설계하중 범위(원문)</th></tr>
+<tr><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left"><b>횡방향</b><br/>제10조제1항제2호</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">설치된 위치의 좌우 6 m를 포함한 <b>12 m 이내</b> 배관의 횡방향 수평지진하중 — 영향구역 내의 <b>수평주행배관, 교차배관, 가지배관</b>의 하중 포함</td></tr>
+<tr><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left"><b>종방향</b><br/>제10조제2항제2호</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">설치된 위치의 좌우 12 m를 포함한 <b>24 m 이내</b> 배관의 수평지진하중 — 수평주행배관·교차배관 하중 포함, <span style="color:#c00000;font-weight:bold">가지배관의 하중은 제외</span></td></tr>
+<tr><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left"><b>수직 최상부 4방향</b><br/>제11조제2호</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">수평직선배관에 부착된 경우 하중은 수직 및 수평방향의 배관을 모두 포함</td></tr>
+<tr><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left"><b>타 설비배관</b><br/>제6조제4항</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">소방시설의 배관과 연결된 타 설비배관을 포함한 수평지진하중도 제2항에 따라 결정</td></tr></table>
+<p>영향구역 안에 상쇄배관이 있으면 그 길이를 합산합니다(제10조제1항제5호·제2항제5호).</p>
+<h3>④ 구한 Fpw로 확인하는 것</h3>
+<ul>
+<li><b>별표 3</b>: 횡방향 버팀대의 수평지진하중은 배관 종류·구경·버팀대 간격(6·8·9·11·12 m)별 영향구역 최대허용하중 이하(제10조제1항제8호). 2026-1호에서 별표 2(수조 검토 항목)가 신설되면서 종전 별표 2가 별표 3으로 번호만 바뀌었습니다.</li>
+<li><b>버팀대 자체</b>: 횡·종방향 수평지진하중에 모두 견딜 것, 세장비 300 이하(제9조제1항제2호·제4호)</li>
+<li><b>고정장치</b>: 작용 수평지진하중 ≤ 허용하중(제12조)</li>
+<li><b>앵커볼트</b>: 버팀대 앵커 최대허용하중 = 제조사 설계하중 × 0.43, 팽창성·화학성 또는 부분 현장타설 부재 정착 시 수평지진하중 × 1.5(제3조의2제3항제3호·제5호)</li>
+<li><b>유효수직반력</b>: 수평설계지진력이 0.5 Wp 초과 + 버팀대 각도 수직으로부터 45° 미만, 또는 1.0 Wp 초과 + 60° 미만(제3조의2제2항제4호)</li>
+<li><b>행가 150 mm 생략</b>: 횡방향 버팀대를 생략하려면 여러 조건 중 하나로 <b>지진계수(Cp) 0.5 이하</b>(제10조제1항제9호라목). 별표 1에서 Cp 0.50은 Ss 0.95입니다.</li>
+</ul>
+<p style="font-size:19px;font-weight:bold;color:#1f3150">3. 그림으로 보기</p>
+<figure><img alt="별표 1 단주기 응답지수 Ss와 지진계수 Cp 그래프, Ss 0.55 가정 시 직선보간 Cp 0.41 예시, Cp 0.5 선 표시" src="https://krsobang.github.io/assets/img/2027-01-01-seismic-horizontal-load/fig1.png" style="max-width:100%"/><figcaption>그림 1. 별표 1 Ss–Cp 값과 직선보간 예시(Ss 0.55는 가정값)</figcaption></figure>
+<figure><img alt="수평지진하중 계산 순서: Cp 정하기, Wp 정하기, Fpw 산정, 별표 3·고정장치·앵커볼트 확인, 유효수직반력, 별표 3 100 mm 12 m 3,842 N 대조 예시" src="https://krsobang.github.io/assets/img/2027-01-01-seismic-horizontal-load/fig2.png" style="max-width:100%"/><figcaption>그림 2. 계산 순서와 별표 3 대조 예시 — 조문 요지(비축척 도식)</figcaption></figure>
+<p style="color:#5d6670;font-size:13px">위 3D 그림은 <b>비축척 개념도</b>입니다. 배관 길이·버팀대 위치·각도는 예시이고 헤드·보·앵커 상세는 생략했습니다. 그림 1·2의 Ss 0.55는 계산 방법을 보이기 위한 가정값이며 특정 지역의 값이 아닙니다. 설치 적합 판정용 도면이 아닙니다.</p>
+<p><b>판단 기준점 주의:</b> ① 별표 3 표의 간격(6·8·9·11·12 m) 사이 값을 어떻게 적용하는지는 원문에 비고가 없습니다 — 관할 소방서·설계 기준서로 확인하세요(확인 필요). ② 별표 3은 표 1~6이 <b>배관 재질별</b>(KSD3507, KSD3562 #40, KSD3576 #10·#20, KSD3595, CPVC)로 나뉩니다. 시공 중 배관 재질이 바뀌면 같은 간격이라도 허용하중이 달라집니다. ③ 종방향 하중에서 가지배관을 빼는 것은 원문 그대로지만, 횡방향은 가지배관까지 넣습니다 — 두 값을 하나로 쓰지 않습니다.</p>
+<div><p style="font-weight:bold;margin-bottom:2px">Q. 별표 3 원본 첫 쪽 보기(표 1~3 일부)</p>
+<figure><img alt="별표 3 소화배관의 종류별 흔들림 방지 버팀대의 간격에 따른 영향구역의 최대허용하중 원본 첫 쪽" src="https://krsobang.github.io/assets/img/2027-01-01-seismic-horizontal-load/src3.png" style="max-width:100%"/><figcaption>별표 3 소화배관의 종류별 흔들림 방지 버팀대의 간격에 따른 영향구역의 최대허용하중(N) — 국가법령정보센터 첨부 PDF 원본 1쪽, 2027. 1. 1. 내려받음</figcaption></figure>
+</div>
+<p style="font-size:19px;font-weight:bold;color:#1f3150">4. 단계별 확인사항</p>
+<table style="border-collapse:collapse;width:100%"><tr><th style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left;background:#f4f6f8;font-weight:bold;width:22%">단계</th><th style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left;background:#f4f6f8;font-weight:bold">확인할 것</th></tr>
+<tr><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left"><b>설계</b></td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">지진구역·Z·S·Ss와 적용 방법(가목/나목)을 계산서 첫머리에 적음. 버팀대마다 영향구역(횡 12 m, 종 24 m) 안 배관 길이·구경·충수 중량 × 1.15를 표로 정리하고 Fpw와 별표 3 허용하중을 나란히 기재</td></tr>
+<tr><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left"><b>시공</b></td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">배관 경로 변경, 가지배관 추가, 타 설비배관 연결이 생기면 해당 영향구역 Wp가 바뀌므로 계산서 갱신 요청. 버팀대 각도가 계산서 가정과 다르면(45°·60° 경계) 유효수직반력 검토 대상인지 확인</td></tr>
+<tr><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left"><b>감리</b></td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">계산서의 배관 재질·구경이 자재승인과 같은지, 별표 3 표 번호(재질)가 맞는지, 행가 150 mm 생략을 적용했다면 Cp 0.5 이하 근거가 있는지 확인</td></tr>
+<tr><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left"><b>유지관리</b></td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">배관 증설·교체 공사 때 기존 계산서를 기준으로 영향구역 하중 변화 검토</td></tr></table>
+<p style="font-size:19px;font-weight:bold;color:#1f3150">5. 적용 시점과 경과조치(연혁 대조)</p>
+<table style="border-collapse:collapse;width:100%"><tr><th style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left;background:#f4f6f8;font-weight:bold;width:16%">구분</th><th style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left;background:#f4f6f8;font-weight:bold;width:30%">판본(시행일)</th><th style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left;background:#f4f6f8;font-weight:bold">제3조의2제2항 · 제6조제2항 · 별표 1</th></tr>
+<tr><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left"><b>현행</b></td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">소방청고시 제2026-1호<br/>(2026. 3. 1.)</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">—</td></tr>
+<tr><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">직전</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">소방청고시 제2022-76호<br/>(2022. 12. 1.)</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">현행과 같음(별표 1 값 같음)</td></tr>
+<tr><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">2021 개정</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">소방청고시 제2021-15호<br/>(2021. 2. 19.)</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">현행과 같음(별표 1 값 같음) — 제3조의2·별표 1 신설 판본</td></tr>
+<tr><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">2017 판</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">소방청고시 제2017-1호<br/>(2017. 7. 26.)</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">제3조의2·별표 1 없음. 제6조제2항 "배관의 수평지진하중의 산정은 다음 각 호에 따라서 계산" — 각 호 내용은 게시 본문에 표시되지 않음. 가동중량 정의 "가압송수장치·배관의 기타 부속품 무게를 포함하기 위한 중량으로 용수가 충전된 배관무게의 1.15배"</td></tr>
+<tr><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">제정</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">국민안전처고시 제2015-138호<br/>(2016. 1. 25.)</td><td style="border:1px solid #d9dde2;padding:8px 10px;vertical-align:top;text-align:left">2017 판과 같음</td></tr></table>
+<ul>
+<li><b>개정 요약(제2021-15호 개정이유):</b> "소화배관의 수평지진하중 산정 시 단주기 응답지수별 지진계수를 적용함(안 제3조의2)", "횡방향 흔들림 방지 버팀대의 간격에 따른 영향구역의 최대허용하중 기준을 마련함(안 제10조)", "종방향 흔들림 방지 버팀대의 수평지진하중에서 가지배관을 제외"</li>
+<li><b>정의 변경:</b> 제2021-15호에서 "수평지진하중(Fpw)" 정의(제3조제4호) 신설, 가동중량(Wp) 정의에 수조·함류·제어반등·저장용기·비상전원 추가</li>
+<li><b>별표 번호:</b> 제2026-1호에서 별표 2(수조 검토 항목) 신설 → 최대허용하중 표가 별표 2 → 별표 3</li>
+<li><b>경과조치(부칙 제2026-1호 제2조):</b> 시행 전 건축허가 등의 신청·신고 또는 소방시설공사 착공신고 → 종전 기준</li>
+<li><b>경과조치(부칙 제2021-15호 제2조):</b> 시행 당시 건축허가 등의 동의 또는 착공신고 완료 → 종전 기준</li>
+<li><b>확인하지 못함:</b> 2017·2015 판 제6조제2항 각 호 본문(게시 본문에 표시되지 않음), 별표 3 간격 사이값 적용 방법, Ss 1.00 초과 시 적용에 대한 소방청 질의회신</li>
+</ul>
+<p style="color:#5d6670;font-size:13px">대조: 2027. 1. 1. 국가법령정보센터 판본 본문(내진설계 기준 5개 판본, 별표 1 첨부파일 제2026-1호·제2022-76호·제2021-15호, 제2021-15호·제2026-1호 제정·개정이유).</p>
+<p style="font-size:19px;font-weight:bold;color:#1f3150">자주 묻는 것</p>
+<div><p style="font-weight:bold;margin-bottom:2px">Q. Cp × Wp로 계산하면 KDS로 따로 계산하지 않아도 되나요?</p><p>원문은 가목과 나목 중 "어느 하나를 적용"한다고 정했습니다. 가목으로 계산했다면 나목 계산을 따로 요구하는 문구는 기준에 없습니다. 다만 수조·가압송수장치·제어반등처럼 배관이 아닌 기기의 지진하중은 제1호(KDS 비구조요소)와 제2호(× 0.7)를 따릅니다.</p></div>
+<div><p style="font-weight:bold;margin-bottom:2px">Q. 종방향 버팀대 계산에 가지배관을 넣으면 안 되나요?</p><p>원문은 종방향 설계하중을 수평주행배관·교차배관 하중으로 산정하고 "가지배관의 하중은 제외"한다고 정했습니다. 넣으면 더 안전 쪽이지만 기준이 요구하는 값은 아닙니다(일반적 해석). 횡방향은 가지배관 하중을 포함합니다.</p></div>
+<div><p style="font-weight:bold;margin-bottom:2px">Q. Cp 0.51이면 유효수직반력 검토가 필요한가요?</p><p>제4호 조건은 "수평설계지진력이 0.5Wp를 초과"하고 버팀대 각도가 수직으로부터 45° 미만인 경우입니다. Cp × Wp로 구한 값이 0.5 Wp를 넘고 버팀대를 45° 미만으로 세우면 해당한다고 보는 것이 조문 구조상 자연스럽습니다(일반적 해석). 각도를 45° 이상으로 두면 1.0 Wp 조건만 남습니다.</p></div>
+<p style="font-size:19px;font-weight:bold;color:#1f3150">공식 원문 링크</p>
+<p>· <a href="https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000273292&amp;chrClsCd=010202">소방시설의 내진설계 기준 현행(소방청고시 제2026-1호) — 본문·부칙·별표 1~4</a><br/>
+· <a href="https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000216346&amp;chrClsCd=010202">직전 판본(소방청고시 제2022-76호)</a> · <a href="https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000198115&amp;chrClsCd=010202">제2021-15호(개정이유 포함)</a> · <a href="https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000097380&amp;chrClsCd=010202">제2017-1호</a> · <a href="https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000033722&amp;chrClsCd=010202">제정 제2015-138호</a><br/>
+· 같이 보기: <a href="https://blog.naver.com/bkm1019/224536457244">흔들림 방지 버팀대 — 제9조~제11조·별표 3</a>, <a href="https://blog.naver.com/bkm1019/224536415336">앵커볼트 — 제3조의2제3항</a>, <a href="https://blog.naver.com/bkm1019/224536467013">버팀대 고정장치 — 제12조</a></p>
+<p style="color:#5d6670;font-size:13px">2027. 1. 1. 국가법령정보센터 원문 기준으로 작성했습니다. 기준은 개정될 수 있으니 적용 시점의 원문을 확인하세요.</p>
+
+<p style="color:#1d4f7a">#소방내진 #내진설계기준 #수평지진하중 #Fpw #지진계수 #Cp #가동중량 #흔들림방지버팀대 #영향구역</p></div>
+<script>
+let n=0;const go=document.getElementById('go'),m=document.getElementById('m');
+async function cp(id){const el=document.getElementById(id);
+try{const h=new Blob([el.innerHTML],{type:'text/html'}),t=new Blob([el.innerText],{type:'text/plain'});
+await navigator.clipboard.write([new ClipboardItem({'text/html':h,'text/plain':t})]);return true;}
+catch(e){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);
+try{return document.execCommand('copy');}catch(_){return false;}}}
+async function step(){
+ if(n%2===0){if(await cp('t')){m.textContent='제목 복사됨 → 네이버 제목 칸에 Ctrl+V. 다음은 본문입니다.';go.textContent='② 본문 복사';n++;}else m.textContent='복사가 막혔습니다. Ctrl+C를 누르세요.';}
+ else{if(await cp('c')){m.textContent='본문 복사됨 → 네이버 본문에 Ctrl+V. 끝나면 발행하세요.';go.textContent='처음부터 다시 (① 제목)';n++;}else m.textContent='복사가 막혔습니다. Ctrl+C를 누르세요.';}
+}
+async function zipAll(){const imgs=[...document.querySelectorAll('#c img')];if(!imgs.length){m.textContent='이 글에는 그림이 없습니다.';return;}
+ m.textContent='그림 묶는 중...';
+ try{const z=new JSZip();let i=1;for(const im of imgs){const r=await fetch(im.src);const b=await r.blob();z.file(String(i).padStart(2,'0')+'_그림.png',b);i++;}
+ const out=await z.generateAsync({type:'blob'});const a=document.createElement('a');a.href=URL.createObjectURL(out);a.download='seismic-horizontal-load_그림.zip';document.body.appendChild(a);a.click();a.remove();
+ m.textContent='그림 '+imgs.length+'장을 ZIP으로 받았습니다(다운로드 폴더).';}
+ catch(e){m.textContent='ZIP 만들기 실패 — 그림을 오른쪽 클릭해 하나씩 저장하세요.';}}
+</script></body></html>
