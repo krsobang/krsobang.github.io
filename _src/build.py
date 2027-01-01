@@ -51,7 +51,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import naver
 
 # 2027-01-01 사용자 지시: 새 글 맨 아래 한국소방 「공사서류 작업실」 광고(meta ad: hankuk-docs)
-AD_HTML='\n<figure class="ad"><img loading="lazy" src="../assets/img/ad/hankuk-docs.png" alt="한국소방 공사서류 작업실 광고: 감리 착수부터 완공까지 소방서류를 한 번 입력으로 — 감리자 지정신고서, 감리원 배치통보서, 착공신고서, 완공검사신청서, 성능시험조사표, 착공계·준공계, 홈페이지 곧 오픈. 견본 서류와 홈페이지 화면"><figcaption>광고 · 한국소방 「공사서류 작업실」 — 홈페이지 곧 오픈(견본은 가상 현장 정보)</figcaption></figure>\n'
+AD_HTML='\n<figure class="ad"><img loading="lazy" src="../assets/img/ad/hankuk-docs.png" alt="한국소방 공사서류 작업실 광고: 감리 착수부터 완공까지 소방서류를 한 번 입력으로 — 감리자 지정신고서, 감리원 배치통보서, 착공신고서, 완공검사신청서, 성능시험조사표, 착공계·준공계, 홈페이지 곧 오픈. 홈페이지 화면"><figcaption>광고 · 한국소방 「공사서류 작업실」 — 홈페이지 곧 오픈</figcaption></figure>\n'
 def main():
     posts=sorted((parse(f) for f in glob.glob(os.path.join(ROOT,'_src','posts','*.html'))),key=lambda p:p['date'],reverse=True)
     os.makedirs(os.path.join(ROOT,'posts'),exist_ok=True); os.makedirs(os.path.join(ROOT,'category'),exist_ok=True)
