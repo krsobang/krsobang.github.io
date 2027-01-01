@@ -50,6 +50,8 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import naver
 
+# 2027-01-01 사용자 지시: 새 글 맨 아래 한국소방 「공사서류 작업실」 광고(meta ad: hankuk-docs)
+AD_HTML='\n<figure class="ad"><img loading="lazy" src="../assets/img/ad/hankuk-docs.png" alt="한국소방 공사서류 작업실 광고: 감리 착수부터 완공까지 소방서류를 한 번 입력으로 — 감리자 지정신고서, 감리원 배치통보서, 착공신고서, 완공검사신청서, 성능시험조사표, 착공계·준공계, 홈페이지 곧 오픈. 견본 서류와 홈페이지 화면"><figcaption>광고 · 한국소방 「공사서류 작업실」 — 홈페이지 곧 오픈(견본은 가상 현장 정보)</figcaption></figure>\n'
 def main():
     posts=sorted((parse(f) for f in glob.glob(os.path.join(ROOT,'_src','posts','*.html'))),key=lambda p:p['date'],reverse=True)
     os.makedirs(os.path.join(ROOT,'posts'),exist_ok=True); os.makedirs(os.path.join(ROOT,'category'),exist_ok=True)
@@ -67,6 +69,8 @@ def main():
         if ts:
             tiles='<div class="tiles">'+''.join('<div class="tile"><div class="k">{}</div><div class="v">{}</div><div class="s">{}</div></div>'.format(*(t.split('|')+['',''])[:3]) for t in ts)+'</div>'
         tg=('<div class="tags">'+''.join(f'<span>#{html.escape(t.strip())}</span>' for t in p.get('tags','').split(',') if t.strip())+'</div>') if p.get('tags') else ''
+        if p.get('ad')=='hankuk-docs' and AD_HTML not in p['body']:
+            p['body']=p['body']+AD_HTML
         inner=hero+tiles+p['body']+tg
         naver.write(ROOT, p)
         open(os.path.join(ROOT,'posts',p['slug']+'.html'),'w',encoding='utf-8').write(page(p['title']+' | '+S['title'],inner,'../',p.get('summary','')))
